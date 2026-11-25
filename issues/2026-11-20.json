@@ -1,0 +1,225 @@
+{
+  "date": "2026-11-20",
+  "id": "2026-11-20",
+  "label": "正式刊 013",
+  "window_start": "2026-11-17",
+  "window_end": "2026-11-19",
+  "coverage": "内容范围：2026.11.17—11.19（三个完整自然日）｜7 条，按项目去重。本期为名义刊日 2026-11-20 的迟发刊，2026-11-26 补发。品牌与标志项目为主：Brand New 在 11 月 17—19 日更新 6 个项目（其中 Sainsbury 与 It's Nice That 同项目，合并为一条并采用后者正文），It's Nice That 另有一篇出版物设计访谈。Brand New 正文在订阅墙后，仅依据公开标题、行业标签与官方新旧对照图记录。",
+  "published_on": "2026-11-26",
+  "source_failures": [
+    "扫描 19 个来源、160 条候选；按 scan-cache.json 分来源候选与媒体首页核对后，只读入选正文。Design360° 返回 404、Canva Newsroom 返回 403。",
+    "Brand New 的自动 feed 仍指向旧 The Follow-up 播客，改为核对当前公开首页日期与标题：11 月 17—19 日各 2 条，11 月 20 日 2 条。",
+    "标志情报局 RSS 只放最近 10 条（11 月 20—25 日），11 月 17—19 日无条目；该站对脚本请求返回防火墙页，正文改用浏览器逐篇核对。",
+    "Dezeen、The Dieline、Print 在 11 月 17—19 日有更新，但条目以建筑、室内和专栏为主，未达本期品牌/平面设计入选标准；BP&O 首页无窗口内日期。"
+  ],
+  "articles": [
+    {
+      "id": "northdesign-sainsbury-20261117",
+      "title": "North Design 用 Foster 的结构草图做出三重拱形标志，Sainsbury 博物馆与艺术中心换新身份",
+      "name": "Sainsbury Museum and Art Centre",
+      "category": "标志设计",
+      "secondary": "字体设计",
+      "region": "英国",
+      "studio": "North Design",
+      "date": "2026.11.17 报道｜机构更名同期启用",
+      "summary": "位于诺里奇东英吉利大学校园的 Sainsbury Centre 更名为 Sainsbury Museum and Art Centre，由 North Design 重塑品牌。标志的起点是 Norman Foster 1978 年原建筑方案里的一张结构钢架草图：North 把三组互锁的钢架形态归纳成三重拱形，作为新标志的基本结构，并参照 Otl Aicher 的「智能几何」方法，用数学网格组织这套形体。配套的定制字体 SM Baumer Mono 是等宽字体，被装进一个双模式排版引擎：功能性模式用于行政与导视，字距规整；表现性模式放开字距，供海报与数字屏使用。色彩取自建筑的原材料，榉木、混凝土与金属的色调构成主色板。North 此前做过 Magnum、Barbican、Somerset House 与 Tate 等文化机构项目。",
+      "source": "It's Nice That",
+      "url": "https://www.itsnicethat.com/articles/north-design-sainsbury-museum-and-art-centre-graphic-design-171126",
+      "note": "同项目在 Brand New 11 月 17 日以 Noted 收录，本条目合并两处来源，以 It's Nice That 正文为准；官方启用日期文中未给出，只写「报道日」与「更名同期」。",
+      "kind": "项目报道",
+      "images": [
+        "https://m.itsnicethat.com/original_images/Sainsbury_Museum_and_Art_Centre_logo.jpg",
+        "https://m.itsnicethat.com/original_images/North_Design_Sainsbury_Museum_and_Art_Centre_How_Do_We_Find_Love_1.jpg",
+        "https://m.itsnicethat.com/original_images/North_Design_Sainsbury_Museum_and_Art_Centre_tote_bag_2.jpg"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {
+        "https://m.itsnicethat.com/original_images/North_Design_Sainsbury_Museum_and_Art_Centre_How_Do_We_Find_Love_1.jpg": {
+          "url": "https://m.itsnicethat.com/original_images/North_Design_Sainsbury_Museum_and_Art_Centre_How_Do_We_Find_Love_1.jpg?class=w1080",
+          "paths": [
+            [
+              "设计",
+              "Sainsbury Museum and Art Centre"
+            ]
+          ],
+          "tags": [
+            "海报设计",
+            "品牌设计"
+          ],
+          "brands": []
+        },
+        "https://m.itsnicethat.com/original_images/North_Design_Sainsbury_Museum_and_Art_Centre_tote_bag_2.jpg": {
+          "url": "https://m.itsnicethat.com/original_images/North_Design_Sainsbury_Museum_and_Art_Centre_tote_bag_2.jpg?class=w1080",
+          "paths": [
+            [
+              "设计",
+              "Sainsbury Museum and Art Centre"
+            ]
+          ],
+          "tags": [
+            "标志设计",
+            "视觉设计"
+          ],
+          "brands": []
+        }
+      }
+    },
+    {
+      "id": "callumabbott-almanac-20261118",
+      "title": "没有图库预算的 200 页年鉴：Callum Abbott 用 40 款字体撑起 The Other Almanac 的改版",
+      "name": "The Other Almanac",
+      "category": "版式设计",
+      "secondary": "字体设计",
+      "region": "美国",
+      "studio": "Callum Abbott（独立设计师）",
+      "date": "2026.11.18 报道",
+      "summary": "生态主题出版物 The Other Almanac 在创刊四年后改版，条件很硬：不能使用任何新拍摄或新绘制的图像，页数超过 200 页。独立设计师 Callum Abbott 与编辑 Ana Ratner 改用历史图像与公有领域素材，把版面重心放在字体、色彩和尺寸的对比上：全书用了约 40 款字体，不少来自 DaFont、1001 Fonts 等免费字体站，参考对象是 Whole Earth 目录的剪贴式排版与 1970 年代 Hallmark 日历那种信息密集的色块拼贴。Abbott 的说法是限制反而成了最好的题设，「好的设计师能让免费字体看起来很贵」。他此前在 Dazed、Pitchfork 与 Pioneer Works 做 in-house 设计，近年开始独立接案，工作重心放在能拿在手里的印刷品。",
+      "source": "It's Nice That",
+      "url": "https://www.itsnicethat.com/articles/callum-abbott-other-almanac-mutt-art-review-graphic-design-publication-project-181126",
+      "note": "文中图像同时出现 The Other Almanac 2027 与 Mutt: A Review 两种出版物，配图按实际画面选择。报道日 11 月 18 日，印刷品上市日期未给出。",
+      "kind": "项目报道",
+      "images": [
+        "https://m.itsnicethat.com/original_images/Mutt-Issue5-COVER.jpg",
+        "https://m.itsnicethat.com/original_images/Mutt5-1800x1350px_1.jpg",
+        "https://m.itsnicethat.com/original_images/2000x1500px-SCANS_0019_Curves_1_copy_13.jpg"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {
+        "https://m.itsnicethat.com/original_images/Mutt5-1800x1350px_1.jpg": {
+          "url": "https://m.itsnicethat.com/original_images/Mutt5-1800x1350px_1.jpg?class=w1080",
+          "paths": [
+            [
+              "设计",
+              "The Other Almanac"
+            ]
+          ],
+          "tags": [
+            "版式设计"
+          ],
+          "brands": []
+        },
+        "https://m.itsnicethat.com/original_images/2000x1500px-SCANS_0019_Curves_1_copy_13.jpg": {
+          "url": "https://m.itsnicethat.com/original_images/2000x1500px-SCANS_0019_Curves_1_copy_13.jpg?class=w1080",
+          "paths": [
+            [
+              "设计",
+              "The Other Almanac"
+            ]
+          ],
+          "tags": [
+            "版式设计",
+            "字体设计"
+          ],
+          "brands": []
+        }
+      }
+    },
+    {
+      "id": "mnassociates-tabbbb-20261117",
+      "title": "M — N Associates 为 TABBBB 做的新标志：把六个字母压成一条等距字标",
+      "name": "TABBBB",
+      "category": "标志设计",
+      "secondary": "品牌设计",
+      "region": "香港",
+      "studio": "M — N Associates",
+      "date": "2026.11.17 报道",
+      "summary": "Brand New 在 11 月 17 日以 Reviewed 收录 M — N Associates 为 TABBBB 设计的新标志与身份。公开页面只放出字标图：小写、等宽排布，六个字母以相同字距横向铺开，标志本身几乎不依赖图形符号，靠字形比例与间距建立识别。Brand New 的行业标签未给出更多应用场景，正文在订阅墙后。",
+      "source": "Brand New",
+      "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_tabbbb_by_m___n_associates.php",
+      "note": "正文在订阅墙后，仅记录公开标题、编辑分级（Reviewed）与官方字标图，不转述未读到的观点。",
+      "kind": "项目报道",
+      "images": [
+        "https://www.underconsideration.com/brandnew/wp/wp-content/uploads/2026/11/tabbbb_logo_new-1.png"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {}
+    },
+    {
+      "id": "motg-jjdairy-20261118",
+      "title": "J&J Dairy 换标：M/OTG 把旧包装上的奶罐插画收进一个更硬朗的字标里",
+      "name": "J&J Dairy",
+      "category": "包装设计",
+      "secondary": "标志设计",
+      "region": "未注明",
+      "studio": "M/OTG",
+      "date": "2026.11.18 报道",
+      "summary": "Brand New 11 月 18 日以 Reviewed 收录 M/OTG 为 J&J Dairy 做的新标志、身份与包装。公开的新旧对照图显示：旧标志是蓝色方形底，白色衬线 J&J 加「KOSHER DAIRY」小字，底部压一条红绿波浪带；新标志把整体改成向右倾斜的红色平行四边形，白色衬线 J/&/J 居中，左上角标 ESTD、右下角标 1948，红绿波浪带被去掉。正文与完整包装图在订阅墙后。",
+      "source": "Brand New",
+      "url": "https://www.underconsideration.com/brandnew/archives/new_logo_identity_and_packaging_for_jj_dairy_by_m_otg.php",
+      "note": "仅根据公开的新旧对照图描述可见变化，不评价未读到的设计说明；报道日 11 月 18 日，项目上线日未知。",
+      "kind": "项目报道",
+      "images": [
+        "https://www.underconsideration.com/brandnew/wp/wp-content/uploads/2026/11/JJ_Dairy_before_after_logo.png"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {}
+    },
+    {
+      "id": "tatil-caixa-20261118",
+      "title": "巴西联邦储蓄银行 Caixa 更新标志：Tátil Design 把橙蓝斜杠改成更规整的几何 X",
+      "name": "Caixa",
+      "category": "标志设计",
+      "secondary": "品牌设计",
+      "region": "巴西",
+      "studio": "Tátil Design",
+      "date": "2026.11.18 报道",
+      "summary": "Brand New 11 月 18 日以 Noted 收录 Tátil Design 为巴西联邦储蓄银行 Caixa 做的新标志与身份。公开对照图显示：旧标志为深蓝绿色全大写 CAIXA，橙色 X 嵌在字母之间；新标志改成小写 caixa、字重更粗、转角更圆，蓝色调更亮，橙色 X 放大并带斜切。正文在订阅墙后，未见完整应用系统。",
+      "source": "Brand New",
+      "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_caixa_by_tatil_design.php",
+      "note": "只描述新旧对照图中可见的字形与配色变化；报道日 11 月 18 日，官方启用日未在公开页面给出。",
+      "kind": "项目报道",
+      "images": [
+        "https://www.underconsideration.com/brandnew/wp/wp-content/uploads/2026/11/caixa_logo_before_after.png"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {}
+    },
+    {
+      "id": "koto-nubank-20261119",
+      "title": "Nubank 新身份：Koto 与内部团队把紫色 nu 符号扩成一套可换装的内容系统",
+      "name": "Nubank",
+      "category": "标志设计",
+      "secondary": "品牌设计",
+      "region": "巴西",
+      "studio": "Koto + Nubank 内部团队",
+      "date": "2026.11.19 报道",
+      "summary": "Brand New 11 月 19 日以 Reviewed 收录 Koto 与 Nubank 内部团队合作的品牌更新。公开的拼贴图里可以看到，核心仍是紫色底上的「nu」符号，但外围长出大量内容模块：信用卡、App 界面、海报和户外的紫色色块被统一在同一套高饱和视觉里；标签显示项目涉及 Blackletra 字体、信用卡与紫色系统。正文在订阅墙后。",
+      "source": "Brand New",
+      "url": "https://www.underconsideration.com/brandnew/archives/new_identity_for_nubank_by_koto.php",
+      "note": "正文在订阅墙后，仅依据公开拼贴图与页面标签（#banking #Blackletra #brazil #credit card #koto #purple #sans）记录。",
+      "kind": "项目报道",
+      "images": [
+        "https://www.underconsideration.com/brandnew/wp/wp-content/uploads/2026/11/Nubank_new.jpg"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {}
+    },
+    {
+      "id": "studiocronica-equator-20261119",
+      "title": "The Equator Company 新标志：Studio Cronica 把地球切成一个带眼睛的白色剪影",
+      "name": "The Equator Company",
+      "category": "标志设计",
+      "secondary": "品牌设计",
+      "region": "未注明",
+      "studio": "Studio Cronica",
+      "date": "2026.11.19 报道",
+      "summary": "Brand New 11 月 19 日以 Noted 收录 Studio Cronica 为 The Equator Company 设计的新标志与身份。公开图为深棕底上的白色标志：一个被斜线切开的球形剪影，缺口处形成类似眼睛的圆点，右侧配无衬线字标，整体只用两种颜色。正文在订阅墙后。",
+      "source": "Brand New",
+      "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_the_equator_company_by_studio_cronica.php",
+      "note": "只依据公开标志图描述；编辑分级 Noted，正文未读到。",
+      "kind": "项目报道",
+      "images": [
+        "https://www.underconsideration.com/brandnew/wp/wp-content/uploads/2026/11/the_equator_company_logo_new.png"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {}
+    }
+  ]
+}

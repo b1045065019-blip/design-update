@@ -1,0 +1,349 @@
+{
+  "date": "2026-11-26",
+  "id": "2026-11-26",
+  "label": "正式刊 015",
+  "window_start": "2026-11-23",
+  "window_end": "2026-11-25",
+  "coverage": "内容范围：2026.11.23—11.25（三个完整自然日）｜8 条，按项目去重。本期按名义刊日 2026-11-26 当日发布，覆盖 Visa、Docker、Google 系列图标、JSW Motors 等品牌更新，以及一组反斜字体实验、一位独立设计师的项目回顾和一件联名包装。品牌报道日与官方发布日分别标注，Google 两项为「已上线但官网未换」的过渡状态，按实际页面描述。",
+  "published_on": "2026-11-26",
+  "source_failures": [
+    "扫描 19 个来源、160 条候选；候选上限被机构首页导航占满，改按 scan-cache.json 分来源候选与媒体首页核对，只读入选正文。Design360° 返回 404、Canva Newsroom 返回 403。",
+    "标志情报局对脚本请求返回防火墙页，正文与配图改用浏览器逐篇读取；RSS 只放最近 10 条，窗口内 10 条全部核对。",
+    "It's Nice That 首页 feed 已失效，改为解析当前首页与文章页；Dezeen、The Dieline、Print 用 RSS 核对日期。",
+    "本期未收录同日 LogoNews 的 Fntastic 与那曲冬虫夏草两条：前者为游戏公司复出公告、标志信息量少，后者为地方农产品 IP，优先级低于已选条目，非来源失败。"
+  ],
+  "articles": [
+    {
+      "id": "basedesign-visa-20261124",
+      "title": "Visa 全球身份更新：Base Design 加了独立 V 符号、定制字体 Visa Sans 和一条「进度条」",
+      "name": "Visa",
+      "category": "标志设计",
+      "secondary": "字体设计",
+      "region": "美国",
+      "studio": "Base Design + Displaay Type Foundry",
+      "date": "2026.11.24 报道｜项目历时近两年",
+      "summary": "Base Design 完成 Visa 全球品牌更新，耗时近两年。核心动作有三个：把字标里的翼尖元素抽出来做成独立的 V 符号，主要用于 App 图标、数字界面和动态场景，与字标并存而不是替代；与 Displaay Type Foundry 合作定制 Visa Sans，字宽的窄比例和 12 度倾斜来自原有字标，共 6 个字重、含正体与斜体，支持 115 种语言，货币符号单独做过调整；把原标志里的横向色带发展成一条「进度条」图形装置，可装颜色、文案、字标与 V 符号，高端产品线用抬高的线条，B2B 用透明条，动态里一律从左往右逐字母出现。品牌蓝与黄、字标本身没有改动，只扩充了色板；另做了一段交易成功的提示音「the ding」。",
+      "source": "It's Nice That",
+      "url": "https://www.itsnicethat.com/articles/base-design-visa-brand-refresh-graphic-design-project-241126",
+      "note": "报道日 11 月 24 日；官方全面切换时间文中未给出。引述来自 Base Design 管理合伙人 Min Lew。",
+      "kind": "项目报道",
+      "images": [
+        "https://m.itsnicethat.com/original_images/16_PRESS_Visa.jpg",
+        "https://m.itsnicethat.com/original_images/09_PRESS_Visa_STATIC_ALT.png",
+        "https://m.itsnicethat.com/original_images/Visa_BaseNYC_2026_Typography-4.png",
+        "https://m.itsnicethat.com/original_images/15_PRESS_Visa.png"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {
+        "https://m.itsnicethat.com/original_images/09_PRESS_Visa_STATIC_ALT.png": {
+          "url": "https://m.itsnicethat.com/original_images/09_PRESS_Visa_STATIC_ALT.png?class=w1080",
+          "paths": [
+            [
+              "设计",
+              "Visa"
+            ]
+          ],
+          "tags": [
+            "标志设计"
+          ],
+          "brands": []
+        },
+        "https://m.itsnicethat.com/original_images/Visa_BaseNYC_2026_Typography-4.png": {
+          "url": "https://m.itsnicethat.com/original_images/Visa_BaseNYC_2026_Typography-4.png?class=w1080",
+          "paths": [
+            [
+              "设计",
+              "Visa"
+            ]
+          ],
+          "tags": [
+            "字体设计"
+          ],
+          "brands": []
+        },
+        "https://m.itsnicethat.com/original_images/15_PRESS_Visa.png": {
+          "url": "https://m.itsnicethat.com/original_images/15_PRESS_Visa.png?class=w1080",
+          "paths": [
+            [
+              "设计",
+              "Visa"
+            ]
+          ],
+          "tags": [
+            "视觉设计",
+            "品牌设计"
+          ],
+          "brands": []
+        }
+      }
+    },
+    {
+      "id": "ostromentsky-backslanted-20261125",
+      "title": "把斜体倒过来：Yury Ostromentsky 的 Backslanted 系列用向后倾的字回应「被掀翻」的现实",
+      "name": "Backslanted",
+      "category": "字体设计",
+      "secondary": "版式设计",
+      "region": "格鲁吉亚（设计师生于莫斯科）",
+      "studio": "Yury Ostromentsky",
+      "date": "2026.11.25 报道",
+      "summary": "Backslanted 不是一套字库，而是持续扩展的字体实验系列：把不同风格、字重和角度的字体统一改成向后倾斜。作者 Yury Ostromentsky 生于莫斯科、现居格鲁吉亚，与 Ilya Ruderman 共同创办 CSTM Fonts 与 type.today。他说项目始于俄乌战争爆发后一段时间，当时「感觉脚下的地被抽走了」，新闻流是主要参照。常规斜体向前倾，他故意让字向后倒，倾角大到接近不可读，用失衡感表达情绪；同时不断加入新的字形风格、排版特性与语言，做黑体时仍回到传统哥特体的构造里找依据。",
+      "source": "It's Nice That",
+      "url": "https://www.itsnicethat.com/articles/yury-ostromentsky-backslanted-graphic-design-project-251126",
+      "note": "属个人字体实验，不见得对外发售；报道日 11 月 25 日。",
+      "kind": "项目报道",
+      "images": [
+        "https://m.itsnicethat.com/original_images/yury-ostomentsky-graphic-design-itsnicethat-14.png",
+        "https://m.itsnicethat.com/original_images/yury-ostomentsky-graphic-design-itsnicethat-10.png",
+        "https://m.itsnicethat.com/original_images/yury-ostomentsky-graphic-design-itsnicethat-12.png"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {
+        "https://m.itsnicethat.com/original_images/yury-ostomentsky-graphic-design-itsnicethat-10.png": {
+          "url": "https://m.itsnicethat.com/original_images/yury-ostomentsky-graphic-design-itsnicethat-10.png?class=w1080",
+          "paths": [
+            [
+              "设计",
+              "Backslanted"
+            ]
+          ],
+          "tags": [
+            "字体设计"
+          ],
+          "brands": []
+        },
+        "https://m.itsnicethat.com/original_images/yury-ostomentsky-graphic-design-itsnicethat-12.png": {
+          "url": "https://m.itsnicethat.com/original_images/yury-ostomentsky-graphic-design-itsnicethat-12.png?class=w1080",
+          "paths": [
+            [
+              "设计",
+              "Backslanted"
+            ]
+          ],
+          "tags": [
+            "字体设计",
+            "海报设计"
+          ],
+          "brands": []
+        }
+      }
+    },
+    {
+      "id": "caseyroarty-chickenshopdate-20261123",
+      "title": "Casey Roarty 为 Chicken Shop Date 做十周年与最终季视觉：手写体加炸鸡店黄的强对比",
+      "name": "Chicken Shop Date",
+      "category": "视觉设计",
+      "secondary": "标志设计",
+      "region": "英国",
+      "studio": "Casey Roarty Studio",
+      "date": "2026.11.23 报道",
+      "summary": "牛津郡设计师 Casey Roarty 的作品回顾，重点是他为访谈节目 Chicken Shop Date 做的十周年品牌更新与最终季海报：黄色底上手写感连笔字，另一些物料用接近 Morley's 炸鸡店的红色，配合极简排版与手绘字母。Roarty 说自己受 Brian Roettinger、Ed Ruscha、Michael Cina 影响，想在艺术与设计之间工作，参考 Actual Source、Studio Hiho 那类「极简但外放」的做法；他也为伦敦 Peckham 的咖啡馆 Nola 做过身份，用米色、卡片与托特包延续店内材质。",
+      "source": "It's Nice That",
+      "url": "https://www.itsnicethat.com/articles/casey-roarty-graphic-design-discover-231126",
+      "note": "报道日 11 月 23 日；文中同时回顾 2021—2023 年的旧项目，条目只把 Chicken Shop Date 计为窗口内报道的新动态，其余作为背景，不当作本期首发。",
+      "kind": "项目报道",
+      "images": [
+        "https://m.itsnicethat.com/original_images/casey-roarty-graphic-design-itsnicethat-3.jpg",
+        "https://m.itsnicethat.com/original_images/casey-roarty-graphic-design-itsnicethat-4.jpg"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {
+        "https://m.itsnicethat.com/original_images/casey-roarty-graphic-design-itsnicethat-4.jpg": {
+          "url": "https://m.itsnicethat.com/original_images/casey-roarty-graphic-design-itsnicethat-4.jpg?class=w1080",
+          "paths": [
+            [
+              "设计",
+              "Chicken Shop Date"
+            ]
+          ],
+          "tags": [
+            "海报设计",
+            "视觉设计"
+          ],
+          "brands": []
+        }
+      }
+    },
+    {
+      "id": "docker-motto-20261124",
+      "title": "Docker 换标：「蓝色鲸鱼」变轻，集装箱方阵收起，容器公司改讲 AI 智能体的安全运行",
+      "name": "Docker",
+      "category": "标志设计",
+      "secondary": "品牌设计",
+      "region": "美国",
+      "studio": "Motto",
+      "date": "2026.11.19 发布｜2026.11.24 报道",
+      "summary": "11 月 19 日，Docker 发布新品牌标志，与设计机构 Motto 合作重画鲸鱼吉祥物 Moby，品牌主张定为「Run on Trust」。Motto 团队研究了鲸鱼游动、呼吸、进食和休息的姿态，新图形把容器结构与鲸鱼形象结合；旧标头顶的集装箱方阵被收起，线条更轻。Docker 称业务已从软件容器扩展到 AI 智能体的安全运行与管理，容器仍是基础。网站与社交渠道已换新标。",
+      "source": "标志情报局",
+      "url": "https://www.logonews.cn/docker-new-logo.html",
+      "note": "官方发布日 11 月 19 日、报道日 11 月 24 日分开记录；文章标签含 Motto、开源、蓝色、软件、鲸鱼。",
+      "kind": "项目报道",
+      "images": [
+        "https://imgs.logonews.cn/uploads/2026/11/e1053b8e-e3b1-4908-954f-a08b653ffd85.png",
+        "https://imgs.logonews.cn/uploads/2026/11/5e06dd08-b71f-49fc-8623-820f14f61f65.jpg",
+        "https://imgs.logonews.cn/uploads/2026/11/8ce31d9f-3917-4fd9-a6d4-0f364ac071bf.jpg"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {
+        "https://imgs.logonews.cn/uploads/2026/11/5e06dd08-b71f-49fc-8623-820f14f61f65.jpg": {
+          "url": "https://imgs.logonews.cn/uploads/2026/11/5e06dd08-b71f-49fc-8623-820f14f61f65.jpg",
+          "paths": [
+            [
+              "设计",
+              "Docker"
+            ]
+          ],
+          "tags": [
+            "标志设计"
+          ],
+          "brands": []
+        },
+        "https://imgs.logonews.cn/uploads/2026/11/8ce31d9f-3917-4fd9-a6d4-0f364ac071bf.jpg": {
+          "url": "https://imgs.logonews.cn/uploads/2026/11/8ce31d9f-3917-4fd9-a6d4-0f364ac071bf.jpg",
+          "paths": [
+            [
+              "设计",
+              "Docker"
+            ]
+          ],
+          "tags": [
+            "标志设计"
+          ],
+          "brands": []
+        }
+      }
+    },
+    {
+      "id": "google-earth-icon-20261123",
+      "title": "Google Earth 悄悄换图标：五条波浪线减到三条，蓝紫到亮蓝的渐变",
+      "name": "Google Earth",
+      "category": "标志设计",
+      "secondary": "视觉设计",
+      "region": "美国",
+      "studio": "Google（内部团队）",
+      "date": "2026.11.23 报道",
+      "summary": "Google 更新了 Google Earth 应用图标。旧图标由圆形与五条深浅不同的蓝色波浪线组成，用线条层次表现地球；新图标保留圆形与波浪结构，但减少线条数量，并把原来的多级纯蓝改成浅紫蓝到亮蓝的平滑渐变，与 Google 近两年给 Workspace、Contacts、Phone、Messages 等应用换的渐变体系一致。新图标已出现在 Google Play 的 Earth 页面与 Earth Engine 官网，但 Earth 官网首页和用户已安装的应用仍是旧图标。",
+      "source": "标志情报局",
+      "url": "https://www.logonews.cn/google-earth-new-logo-2026.html",
+      "note": "官方未发公告，文章用「近日」；文中没有给具体上线日，只记录报道日 11 月 23 日与可见的替换范围。",
+      "kind": "项目报道",
+      "images": [
+        "https://imgs.logonews.cn/uploads/2026/11/fee061df-9127-40b9-99fa-cfae578c0cdd.png",
+        "https://imgs.logonews.cn/uploads/2026/11/132cb2fc-5da3-4eb8-92e0-f91145dfee70.jpg"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {
+        "https://imgs.logonews.cn/uploads/2026/11/132cb2fc-5da3-4eb8-92e0-f91145dfee70.jpg": {
+          "url": "https://imgs.logonews.cn/uploads/2026/11/132cb2fc-5da3-4eb8-92e0-f91145dfee70.jpg",
+          "paths": [
+            [
+              "设计",
+              "Google Earth"
+            ]
+          ],
+          "tags": [
+            "标志设计"
+          ],
+          "brands": []
+        }
+      }
+    },
+    {
+      "id": "google-translate-icon-20261125",
+      "title": "Google 翻译 11 年来首次换图标：去掉纸张折角，改成圆角渐变",
+      "name": "Google Translate",
+      "category": "标志设计",
+      "secondary": "视觉设计",
+      "region": "美国",
+      "studio": "Google（内部团队）",
+      "date": "2026.11.23 上线｜2026.11.25 报道",
+      "summary": "11 月 23 日，Google 翻译启用新图标，是 2015 年以来首次更换。新图标延续「G 字母 + 汉字『文』」的双层叠加结构，但去掉旧版类似纸张折叠的细节，弱化实体纸张感；边角圆润度大幅增加，整体高度略缩短，后方「文」字由灰白改为浅蓝，前方蓝色图形改成渐变而非单一纯色。新图标已先出现在网页版浏览器标签页，Android 与 iOS 客户端暂未更新，文章预计 Android 版会用白色背景。",
+      "source": "标志情报局",
+      "url": "https://www.logonews.cn/google-translate-new-logo.html",
+      "note": "上线日 11 月 23 日、报道日 11 月 25 日分开记录；客户端推送时间未知。",
+      "kind": "项目报道",
+      "images": [
+        "https://imgs.logonews.cn/uploads/2026/11/21b28d2a-9040-461e-bc89-61c585077f2c.jpg",
+        "https://imgs.logonews.cn/uploads/2026/11/870a4cd7-4538-4793-ba1d-e3f58ae0af7e.jpg"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {
+        "https://imgs.logonews.cn/uploads/2026/11/870a4cd7-4538-4793-ba1d-e3f58ae0af7e.jpg": {
+          "url": "https://imgs.logonews.cn/uploads/2026/11/870a4cd7-4538-4793-ba1d-e3f58ae0af7e.jpg",
+          "paths": [
+            [
+              "设计",
+              "Google Translate"
+            ]
+          ],
+          "tags": [
+            "标志设计"
+          ],
+          "brands": []
+        }
+      }
+    },
+    {
+      "id": "jswmotors-20261125",
+      "title": "JSW Motors 公布新车标：圆环里一个朝右上的箭头，接住集团标志的帆形",
+      "name": "JSW Motors",
+      "category": "标志设计",
+      "secondary": "品牌设计",
+      "region": "印度",
+      "studio": "JSW Motors（内部团队，合作方未注明）",
+      "date": "2026.11.24 公布｜2026.11.25 报道",
+      "summary": "11 月 24 日，印度 JSW 集团旗下乘用车公司 JSW Motors 公布品牌标志，为 12 月 3 日的品牌发布活动预热。车标是圆形轮廓内一个指向右上方的箭头，箭头造型延续 JSW 集团标志里的帆形元素，官方说法是「多元中的团结」，同时对应传统与进步、人与技术；字标用简洁粗体。标志将用于全部车型，并逐步铺到展厅、社交与广告。JSW Motors 聚焦纯电与混动乘用车，首款车型计划 2026 年 12 月发布，将建独立经销网络，与 JSW MG Motor India 区分。",
+      "source": "标志情报局",
+      "url": "https://www.logonews.cn/jsw-motors-new-logo.html",
+      "note": "标志公布日 11 月 24 日、报道日 11 月 25 日、品牌发布日 12 月 3 日分开记录。",
+      "kind": "项目报道",
+      "images": [
+        "https://imgs.logonews.cn/uploads/2026/11/55307e4e-bc97-4771-beab-6cca82adb952.jpg",
+        "https://imgs.logonews.cn/uploads/2026/11/5d525d82-8ad3-4cac-9c94-8d105db3eb3a.png"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {
+        "https://imgs.logonews.cn/uploads/2026/11/5d525d82-8ad3-4cac-9c94-8d105db3eb3a.png": {
+          "url": "https://imgs.logonews.cn/uploads/2026/11/5d525d82-8ad3-4cac-9c94-8d105db3eb3a.png",
+          "paths": [
+            [
+              "设计",
+              "JSW Motors"
+            ]
+          ],
+          "tags": [
+            "标志设计"
+          ],
+          "brands": []
+        }
+      }
+    },
+    {
+      "id": "dove-craigblack-20261124",
+      "title": "Dove 把补充装外壳做成收藏品：Craig Black 的 Acrylic Fusion 浇在可续用除臭剂上",
+      "name": "Dove Hyper Limited Edition",
+      "category": "包装设计",
+      "secondary": "视觉设计",
+      "region": "英国",
+      "studio": "Craig Black（艺术家）+ Unilever",
+      "date": "2026.11.24 报道",
+      "summary": "Dove 2021 年推出可补充除臭剂，五年后与苏格兰艺术家 Craig Black 合作 Hyper Limited Edition：每支鹅卵石形外壳的上半部覆上他的 Acrylic Fusion 手工浇注颜料，桃色、青绿与深青的颜料像熔岩灯一样流动；下半部保留拉丝银色铝材，并用青色手写签名收尾。The Dieline 的评论点是：补充装要成立，前提是用户愿意长期留着外壳，把它做成可收藏的物件正好解决这个动机问题；艺术家联名通常落在托特包或限量罐上，用在每天都要拿的东西上比较少见。",
+      "source": "The Dieline",
+      "url": "https://thedieline.com/refillable-deodorant-cases-are-built-to-last-doves-latest-is-built-to-collect/",
+      "note": "报道日 11 月 24 日；正文后半在订阅墙后，价格与发售渠道未在公开部分给出。",
+      "kind": "项目报道",
+      "images": [
+        "https://i0.wp.com/thedieline.com/wp-content/uploads/2026/11/Craig-Black-x-Unilever_Dove-Collaboration_Acrylic-Fusion%C2%AE-Hyper-bd53446bf12516e7388988da368351d8-1.jpg"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {}
+    }
+  ]
+}

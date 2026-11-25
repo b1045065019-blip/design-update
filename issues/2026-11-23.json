@@ -1,0 +1,203 @@
+{
+  "date": "2026-11-23",
+  "id": "2026-11-23",
+  "label": "正式刊 014",
+  "window_start": "2026-11-20",
+  "window_end": "2026-11-22",
+  "coverage": "内容范围：2026.11.20—11.22（三个完整自然日）｜6 条，按项目去重。本期为名义刊日 2026-11-23 的迟发刊，2026-11-26 补发。窗口覆盖周末，Brand New 只更新 11 月 20 日两条（周五例牌 Friday Likes 未单列），标志情报局 11 月 20—22 日三条，另外从 Dezeen 与 The Dieline 各取一条海报与包装报道。",
+  "published_on": "2026-11-26",
+  "source_failures": [
+    "扫描 19 个来源、160 条候选；候选上限被机构首页导航占满，改按 scan-cache.json 分来源候选与媒体首页核对，只读入选正文。",
+    "Brand New 11 月 21—22 日为周末无更新，11 月 23 日空版；11 月 20 日两条已核对。",
+    "标志情报局 11 月 21 日另有一条朝鲜国旗比例调整，属旗帜规范而非品牌设计项目，未收录；11 月 21 日德洛集团案例配图为 2026 年 1 月旧素材，报道与项目时序无法确认，暂不收录。",
+    "It's Nice That 在 11 月 20—22 日以活动预告、摄影与文化专栏为主，无品牌/平面项目入选；Design Week、Creative Review 返回 403。"
+  ],
+  "articles": [
+    {
+      "id": "helms-poncho-20261120",
+      "title": "Poncho 新标志：Helms Workshop 把重复字标拆成两段，用负空间做出节奏",
+      "name": "Poncho",
+      "category": "标志设计",
+      "secondary": "品牌设计",
+      "region": "未注明",
+      "studio": "Helms Workshop",
+      "date": "2026.11.20 报道",
+      "summary": "Brand New 11 月 20 日以 Noted 收录 Helms Workshop 为 Poncho 设计的新标志与身份。公开的新旧对照图只放出字标：两个 PONCHO 单词横向排列，字距被拉得很开，字母笔画与间距形成规则的横向节奏，没有额外图形符号。正文在订阅墙后。",
+      "source": "Brand New",
+      "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_poncho_by_helms_workshop.php",
+      "note": "正文在订阅墙后，仅依据公开新旧对照图描述字标；编辑分级 Noted，报道日 11 月 20 日。",
+      "kind": "项目报道",
+      "images": [
+        "https://www.underconsideration.com/brandnew/wp/wp-content/uploads/2026/11/poncho_logo_before_after-1.png"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {}
+    },
+    {
+      "id": "jreast-suica-20261120",
+      "title": "Suica 换吉祥物：世户弘明的紫色兔子以 51.7% 得票胜出，2027 年 4 月接替企鹅",
+      "name": "Suica",
+      "category": "标志设计",
+      "secondary": "视觉设计",
+      "region": "日本",
+      "studio": "世户弘明（Hiroaki Seto）",
+      "date": "2026.11.18 公布｜2026.11.20 报道",
+      "summary": "11 月 18 日，Suica 发行 25 周年之际，JR 东日本公布新吉祥物票选结果：插画家世户弘明创作的 B 案「紫色兔子」以约 86 万票、51.7% 得票率胜出，2027 年 4 月 1 日接替服役 25 年的企鹅，企鹅于 2027 年 3 月 31 日卸任。新角色是圆润的紫色身体、两只垂在头侧的长耳朵，长耳象征倾听，前倾跳跃的姿态对应 Suica 从乘车支付走向日常消费的场景扩展；紫色由代表安心的蓝与代表感动的红混合。评委水野学认为造型简单但印象鲜明，评委会主席小山薰堂认为角色留有想象空间。昵称全球征集到 2026 年 12 月 15 日截止。",
+      "source": "标志情报局",
+      "url": "https://www.logonews.cn/jr-east-unveils-new-mascot-for-suica.html",
+      "note": "公布日 11 月 18 日、报道日 11 月 20 日、正式接棒日 2027 年 4 月 1 日分开记录；票数与得票率引自文章。",
+      "kind": "项目报道",
+      "images": [
+        "https://imgs.logonews.cn/uploads/2026/11/0036fac8-94aa-487b-9154-2c97987054f9.png",
+        "https://imgs.logonews.cn/uploads/2026/11/04bbb039-511a-4692-a16f-e25ab041125d.png",
+        "https://imgs.logonews.cn/uploads/2026/11/25fe558f-8a17-4e7b-9c56-a9e333e9b61c.png"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {
+        "https://imgs.logonews.cn/uploads/2026/11/04bbb039-511a-4692-a16f-e25ab041125d.png": {
+          "url": "https://imgs.logonews.cn/uploads/2026/11/04bbb039-511a-4692-a16f-e25ab041125d.png",
+          "paths": [
+            [
+              "设计",
+              "Suica"
+            ]
+          ],
+          "tags": [
+            "标志设计",
+            "视觉设计"
+          ],
+          "brands": []
+        },
+        "https://imgs.logonews.cn/uploads/2026/11/25fe558f-8a17-4e7b-9c56-a9e333e9b61c.png": {
+          "url": "https://imgs.logonews.cn/uploads/2026/11/25fe558f-8a17-4e7b-9c56-a9e333e9b61c.png",
+          "paths": [
+            [
+              "设计",
+              "Suica"
+            ]
+          ],
+          "tags": [
+            "标志设计"
+          ],
+          "brands": []
+        }
+      }
+    },
+    {
+      "id": "apec2027-vietnam-20261122",
+      "title": "2027 年 APEC 越南峰会会徽：21 条线织成莲花，花瓣同时是字母 A 与 V",
+      "name": "APEC 2027 越南峰会",
+      "category": "标志设计",
+      "secondary": "视觉设计",
+      "region": "越南",
+      "studio": "越南外交部（公开征集，评审选出）",
+      "date": "2026.11.19 发布｜2026.11.22 报道",
+      "summary": "11 月 19 日，越南在深圳 APEC 领导人非正式会议期间接任 2027 年东道主，并公布峰会会徽。会徽以越南国花莲花为原型：每片花瓣同时是字母 A 与 V 的笔画，指向 APEC 与 Vietnam；花瓣内 21 条交织线代表 21 个成员经济体，线条汇聚成一个整体。配色用 APEC 官方色板里的两种蓝与绿做渐变，再加大面积莲花粉；下方「APEC 2027 VIET NAM」用粗体无衬线、稳重蓝色。会徽从 206 位作者的 510 份投稿中选出，先由评审选出 3 案，再由 11 名评审定案。这是越南第三次主办 APEC，2006 年与 2017 年会徽分别取材斗笠与东山铜鼓纹样。",
+      "source": "标志情报局",
+      "url": "https://www.logonews.cn/apec-2027-viet-nam-logo.html",
+      "note": "官方发布日 11 月 19 日、报道日 11 月 22 日分开记录；征集与评审数据引自文章。",
+      "kind": "项目报道",
+      "images": [
+        "https://imgs.logonews.cn/uploads/2026/11/698ee6f4-ce80-436f-96b0-19ee5c039798.png",
+        "https://imgs.logonews.cn/uploads/2026/11/8a0ea9ea-cb96-42e7-9a80-ccdf6c7b99b0.jpg"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {
+        "https://imgs.logonews.cn/uploads/2026/11/8a0ea9ea-cb96-42e7-9a80-ccdf6c7b99b0.jpg": {
+          "url": "https://imgs.logonews.cn/uploads/2026/11/8a0ea9ea-cb96-42e7-9a80-ccdf6c7b99b0.jpg",
+          "paths": [
+            [
+              "设计",
+              "APEC 2027 Vietnam"
+            ]
+          ],
+          "tags": [
+            "标志设计"
+          ],
+          "brands": []
+        }
+      }
+    },
+    {
+      "id": "designmuseum-posters-20261122",
+      "title": "Design Museum 肯辛顿馆十周年：十位设计师出海报，Calvert 画出岔路口，Ive 交出一张留白",
+      "name": "Design Museum 十周年海报",
+      "category": "海报设计",
+      "secondary": "标志设计",
+      "region": "英国",
+      "studio": "Margaret Calvert、Jony Ive / LoveFrom 等十位设计师",
+      "date": "2026.11.22 报道｜馆庆 2026.11.24",
+      "summary": "伦敦 Design Museum 肯辛顿馆 2016 年 11 月 24 日由 OMA、Allies and Morrison 与 John Pawson 完成改造开放，今年满十年，馆方请十位国际设计师各做一张纪念海报。Margaret Calvert 与 Jock Kinneir 在 1960 年代做的公路与交通字体仍在使用，她这次把海报做成路牌样式：一块黄色指示牌上写「Kensington」与「Shad Thames」，指向博物馆从泰晤士河南岸香蕉仓库旧址搬到肯辛顿的路径。Jony Ive 与 LoveFrom 交出的是一张极简印刷品。Tim Burton 等也在名单内。",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/11/22/jony-ive-margaret-calvert-posters-decade-london-design-museum-kensington/",
+      "note": "报道日 11 月 22 日；馆庆日为 11 月 24 日，海报是否对外发售文中未说明，不推测。",
+      "kind": "项目报道",
+      "images": [
+        "https://static-2026.dezeen.com/uploads/2026/11/design-museum-kensington-london-10-year-anniversary-posters_dezeen_2364_col_0-768x1024.jpg",
+        "https://static-2026.dezeen.com/uploads/2026/11/Jony-Ive-and-LoveFrom-for-the-Design-Museum-Limited-Edition-10-Year-Anniversary-Print_Courtesy-of-the-Design-Museum-and-the-artist-227x300.jpg"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {
+        "https://static-2026.dezeen.com/uploads/2026/11/Jony-Ive-and-LoveFrom-for-the-Design-Museum-Limited-Edition-10-Year-Anniversary-Print_Courtesy-of-the-Design-Museum-and-the-artist-227x300.jpg": {
+          "url": "https://static-2026.dezeen.com/uploads/2026/11/Jony-Ive-and-LoveFrom-for-the-Design-Museum-Limited-Edition-10-Year-Anniversary-Print_Courtesy-of-the-Design-Museum-and-the-artist-227x300.jpg",
+          "paths": [
+            [
+              "设计",
+              "Design Museum 10th Anniversary"
+            ]
+          ],
+          "tags": [
+            "海报设计"
+          ],
+          "brands": []
+        }
+      }
+    },
+    {
+      "id": "walsh-insomnia-20261121",
+      "title": "&Walsh 重做 Insomnia Cookies：把「刚出炉的温度」做成一套更亮的包装与身份",
+      "name": "Insomnia Cookies",
+      "category": "包装设计",
+      "secondary": "品牌设计",
+      "region": "美国",
+      "studio": "&Walsh",
+      "date": "2026.11.21 报道",
+      "summary": "The Dieline 11 月 21 日报道 &Walsh 为美国深夜曲奇连锁 Insomnia Cookies 做的品牌重塑。公开摘要写的是保留「睡前现烤曲奇」的原设定，把身份围绕刚出炉的温度感重做；封面图是紫色底、白色大字 INSOMNIA COOKIES 加一块掰开的曲奇，用高对比的紫白配色替代原来的暖色路线。正文在订阅墙后，完整包装系统未见。",
+      "source": "The Dieline",
+      "url": "https://thedieline.com/walsh-gives-insomnia-cookies-a-fresh-new-look-that-highlights-what-already-makes-the-brand-great-the-cookies/",
+      "note": "正文在订阅墙后，仅依据公开导语与封面图；项目上线日未在公开部分给出。",
+      "kind": "项目报道",
+      "images": [
+        "https://i0.wp.com/thedieline.com/wp-content/uploads/2026/11/5f6b1521aad9c9ee934dd14e6df73594.webp"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {}
+    },
+    {
+      "id": "niva-20261120",
+      "title": "Stuart Semple 的订阅制设计软件 NIVA 终于上线：不收订阅费、不接生成式 AI",
+      "name": "NIVA",
+      "category": "视觉设计",
+      "secondary": "产品设计",
+      "region": "英国",
+      "studio": "Stuart Semple",
+      "date": "2026.11.20 报道",
+      "summary": "艺术家 Stuart Semple 2023 年提出的 Adobe 替代计划 Abode，经历延期与范围调整后以 NIVA 之名上线。The Dieline 的报道称它已经不是当初承诺的完整 Adobe 替代品，但仍保持两点：不按订阅收费、不接入生成式 AI，定位是容易上手的创作工具。文章把 NIVA 放回 Adobe 2013 年转向订阅制、又在 Creative Cloud 里推进生成式 AI 的背景下讨论设计师的反弹。",
+      "source": "The Dieline",
+      "url": "https://thedieline.com/stuart-semples-niva-is-finally-here-but-is-it-the-adobe-killer-he-promised/",
+      "note": "属软件产品报道，不是品牌设计项目；配图为官网截图，画面不构成完整设计案例，因此不设默认可导入图。价格与功能细节在订阅墙后，不转述。",
+      "kind": "行业报道",
+      "images": [
+        "https://i0.wp.com/thedieline.com/wp-content/uploads/2026/11/og-image.png"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {}
+    }
+  ]
+}
