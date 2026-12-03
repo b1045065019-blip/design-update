@@ -1,0 +1,263 @@
+{
+  "date": "2026-12-02",
+  "id": "2026-12-02",
+  "label": "正式刊 017（补发）",
+  "window_start": "2026-11-29",
+  "window_end": "2026-12-01",
+  "coverage": "内容范围：2026.11.29—12.01（三个完整自然日）｜7 条，按项目去重。本期为名义刊日 2026-12-02 的补发，实际生成于 12 月 4 日，保留原刊日与连续窗口。收录潘通 2027 年度色、广汽传祺与昊铂换标、Apple 海得拉巴店主视觉、Smith & Diction 的 PHS 两百周年识别、Fluoro 的 Young Barbican、DNCO 的自然史博物馆导视，以及 11 月新字体月度汇总。年度色为全球同日公布，按公布日 12 月 1 日计；国内车标报道日与车展发布日分开标注。",
+  "published_on": "2026-12-04",
+  "source_failures": [
+    "扫描 19 个来源、160 条候选；候选上限被机构首页导航占满，改按 scan-cache.json 分来源候选与媒体 RSS/首页核对，只读入选正文。Canva Newsroom 返回 403。",
+    "Brand New 自动 feed 仍为旧 The Follow-up 播客条目，未采用；其公开首页在窗口内无新品牌项目。",
+    "标志情报局对脚本请求返回防火墙页，改用浏览器逐篇读取；RSS 仅最近 10 条，11 月 29 日至 12 月 1 日的 6 条全部核对。",
+    "标志情报局《GTA6 里的虚构品牌》测验需登录答题，且无作品图，未收入；Etam、photoism 两条正文配图上传于 9 月与 7 月，无法确认窗口内首发，未收入。",
+    "It's Nice That 首页 feed 404，改用首页与文章页；其余来源用 RSS 核对日期。"
+  ],
+  "articles": [
+    {
+      "id": "pantone-aqua-splash-20261201",
+      "title": "潘通 2027 年度色定为 Aqua Splash：三年来第一个真正意义上的颜色",
+      "name": "PANTONE 14-4812 Aqua Splash",
+      "category": "视觉设计",
+      "secondary": "包装设计",
+      "region": "美国",
+      "studio": "Pantone Color Institute",
+      "date": "2026.12.01 公布",
+      "summary": "潘通把 2027 年度色给了 PANTONE 14-4812 Aqua Splash，一种蓝绿之间的水色。前两年分别是 Mocha Mousse 与 Cloud Dancer，媒体普遍认为这次才回到「有颜色的颜色」；Forbes 事前访问 55 位设计师与色彩专家，其中 22 位押绿色系。Pantone Color Institute 执行总监 Leatrice Eiseman 的说法是「辽阔的水色，让人对新变化保持开放，为转变留出空间」，副总裁 Laurie Pressman 强调它的「补水感」能应对现代生活的剧烈摆动。官方给出的用法很具体：屏幕里放在深色底上作视觉焦点，印刷里配反光金属色与珠光纸模拟水的流动；包装上适配护肤、健康与清爽饮品。纸张合作方 GF Smith 的 Colorplan 将推出限量 Aqua Splash 纸；今年还首次与 Water.org 合作，把颜色与海洋回收、水生态保护绑定。12 月 3 日在迈阿密 Rubell Museum 的发布活动免费开放，后续联名包括 Bulova 表、TwoPages 亚麻窗帘、Bosideng 羽绒与 Bath & Body Works 蜡烛。",
+      "source": "Creative Boom",
+      "url": "https://www.creativeboom.com/news/pantones-colour-of-the-year-for-2027/",
+      "note": "全球同日公布，按 12 月 1 日计；Dezeen、Print 同日报道，内容一致，按项目去重只留一条。",
+      "kind": "官方发布",
+      "images": [
+        "https://media.creativeboom.com/5df25ba8-d7f3-4528-b0e8-faa9e4e1abdf/conversions/93fcdcb888c3c39ef986ff33cfbedb398345ddac-medium.webp",
+        "https://media.creativeboom.com/e3cb9282-314c-4ee2-a12c-604e0f88ff45/conversions/a5bc605b165bd15bd13c9d1cc97814ac99a2d25b-medium.webp",
+        "https://media.creativeboom.com/af98b142-dae7-41c8-95cf-f8e9f4d59bcd/conversions/6410743a08f901ba413a9d283dd6c9e53993a525-medium.webp"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {
+        "https://media.creativeboom.com/5df25ba8-d7f3-4528-b0e8-faa9e4e1abdf/conversions/93fcdcb888c3c39ef986ff33cfbedb398345ddac-medium.webp": {
+          "url": "https://media.creativeboom.com/5df25ba8-d7f3-4528-b0e8-faa9e4e1abdf/conversions/93fcdcb888c3c39ef986ff33cfbedb398345ddac-medium.webp",
+          "paths": [
+            [
+              "设计",
+              "PANTONE Aqua Splash 2027"
+            ]
+          ],
+          "tags": [
+            "视觉设计"
+          ],
+          "brands": []
+        }
+      }
+    },
+    {
+      "id": "gac-hyptec-logo-20261130",
+      "title": "广汽传祺与昊铂同时换标：一个去掉电镀做扁平，一个反向往立体里加细节",
+      "name": "广汽传祺 / 广汽昊铂 HYPTEC",
+      "category": "标志设计",
+      "secondary": "字体设计",
+      "region": "中国",
+      "studio": "广汽集团（内部设计团队，报道未署名）",
+      "date": "2026.11.30 报道",
+      "summary": "2026 广州车展期间，广汽随「价值金三角」战略更新品牌标识与视觉系统，除发布与华为乾崑联合打造的高端品牌「启境」新标外，传祺与昊铂也同时换标。传祺沿用了 2010 年首款车以来的「G」字标，这次做扁平化、轻量化：保留椭圆外轮廓与内部 G 结构，用纯色填充取代金属电镀；椭圆与 G 的横向笔画衔接、以斜切收尾形成封闭圆环，内部留白加大后正负形关系更清楚；中文「广汽传祺」笔画变细、去掉装饰性切角，转角改为横平竖直的几何结构。昊铂（HYPTEC）方向相反：保留向上箭头与下方菱形，但加入灰白明暗分区、几何折面与层叠结构，做出类似金属切割的立体感，对应官方「向上看、向内生」的说法。同一集团两个品牌，一个减材质、一个加材质，构成一组对照。",
+      "source": "标志情报局",
+      "url": "https://www.logonews.cn/gacmotor-new-logo.html",
+      "note": "报道日 11 月 30 日；发布场合为 2026 广州车展，官方未给出全渠道切换时间。",
+      "kind": "项目报道",
+      "images": [
+        "https://imgs.logonews.cn/uploads/2026/11/a463136e-9d39-45cf-b61e-fdbe98af211f.png",
+        "https://imgs.logonews.cn/uploads/2026/11/4306f1f7-037b-4e09-b9b8-a913c1891ef6.png",
+        "https://imgs.logonews.cn/uploads/2026/11/4ac92bc3-6816-4a41-98b4-a91beb275c6e.png"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {
+        "https://imgs.logonews.cn/uploads/2026/11/a463136e-9d39-45cf-b61e-fdbe98af211f.png": {
+          "url": "https://imgs.logonews.cn/uploads/2026/11/a463136e-9d39-45cf-b61e-fdbe98af211f.png",
+          "paths": [
+            [
+              "设计",
+              "广汽传祺 HYPTEC 2026"
+            ]
+          ],
+          "tags": [
+            "标志设计"
+          ],
+          "brands": []
+        }
+      }
+    },
+    {
+      "id": "apple-kukatpally-20261129",
+      "title": "Apple 海得拉巴新店的主视觉：一颗被珍珠光泽包住的苹果",
+      "name": "Apple Kukatpally",
+      "category": "视觉设计",
+      "secondary": "品牌设计",
+      "region": "印度",
+      "studio": "Apple（内部团队）",
+      "date": "2026.11.29 报道",
+      "summary": "苹果 11 月 26 日宣布，海得拉巴首家直营店 Apple Kukatpally 将于 12 月 10 日开业，这是印度第七家 Apple Store。按惯例，苹果为新店推出一组免费壁纸与贴纸，并配一份 Apple Music 歌单。海得拉巴有数百年的珍珠加工与贸易史，主视觉因此以珍珠为线索：苹果标志被处理成柔和粉、蓝、紫的虹彩渐变，边缘圆润，像珍珠表面在光下的细腻光泽；贴纸延用同一套色。报道同时回顾了印度其他门店的本地化标志——孟买 BKC 的彩虹色条与格赛车图案、德里 Saket 以层层城门构成苹果轮廓、班加罗尔 Hebbal 用孔雀羽毛填满图标。同一种「用一个图形装一座城市」的方法，第七次复用。",
+      "source": "标志情报局",
+      "url": "https://www.logonews.cn/apple-store-kukatpally.html",
+      "note": "报道日 11 月 29 日；苹果公布开业信息为 11 月 26 日，开店日为 12 月 10 日（尚未发生）。",
+      "kind": "官方发布",
+      "images": [
+        "https://imgs.logonews.cn/uploads/2026/11/f2ba21e3-ee16-4f9e-976b-3b95d2cf4cb0.jpg",
+        "https://imgs.logonews.cn/uploads/2026/11/a8e20e38-e2c0-42b2-b5a3-7a8ace397c49.jpg",
+        "https://imgs.logonews.cn/uploads/2026/11/3d957447-14dd-4757-a603-bbf5575968d6.jpg"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {
+        "https://imgs.logonews.cn/uploads/2026/11/f2ba21e3-ee16-4f9e-976b-3b95d2cf4cb0.jpg": {
+          "url": "https://imgs.logonews.cn/uploads/2026/11/f2ba21e3-ee16-4f9e-976b-3b95d2cf4cb0.jpg",
+          "paths": [
+            [
+              "设计",
+              "Apple Kukatpally"
+            ]
+          ],
+          "tags": [
+            "视觉设计"
+          ],
+          "brands": []
+        }
+      }
+    },
+    {
+      "id": "phs-smithdiction-20261201",
+      "title": "Smith & Diction 为 200 岁的费城园艺学会做识别：字母里长出植物，比例取自城市街格",
+      "name": "Pennsylvania Horticultural Society (PHS)",
+      "category": "品牌设计",
+      "secondary": "字体设计",
+      "region": "美国",
+      "studio": "Smith & Diction（费城）",
+      "date": "2026.12.01 报道",
+      "summary": "PHS 1827 年成立于费城，做城市绿化、空地复绿、社区花园、园艺图书馆与费城花展，2027 年将满两百年。问题很典型：花展国际知名，其他工作却少有人知道属于 PHS。Smith & Diction 的新标把 PHS 三个字母做成花盆，每个字母顶端长出不同植物，整体收在无边框矩形里；矩形的比例直接取自威廉·佩恩规划的费城街格，后续植物插画也沿用同一比例。工作室的 Summer McClure 画的植物既是装饰，也是各项目的图标：鸡尾酒杯里的花代表 Pop Up Garden，带叶的萝卜代表社区花园，橡树叶代表 Healthy Neighborhoods；插画允许溢出格子，系统才不至于僵死。配色以绿与蓝为底，再扩展到粉、紫、青与数十个深浅色阶，对应四季与不同触点。字体从 PHS 历史展览海报里找依据，主字体选 Commercial Type 的 Caslon Doric，配 Extraset 的 ES Park；2027 年花展主题「iconic」则用 OTT 的 Herbus Ornamental 搭配 Bre Furlong 的花卉肖像与一个新的几何牡丹标。",
+      "source": "BP&O",
+      "url": "https://bpando.org/2026/12/01/smith-diction-gives-pennsylvania-horticultural-society-an-iconic-identity-thats-built-to-bloom/",
+      "note": "报道日 12 月 1 日；新识别在 2027 年两百周年之前分阶段启用。",
+      "kind": "项目报道",
+      "images": [
+        "https://bpando.org/wp-content/uploads/PHS-Bloom-Dark-Green-on-Mint.png",
+        "https://bpando.org/wp-content/uploads/phs-philadelphia-horticultural-show-art-direction-brand-identity-logo-design-bpo-review-smith-and-diction-book-spread-2.jpeg",
+        "https://bpando.org/wp-content/uploads/phs-philadelphia-horticultural-show-art-direction-brand-identity-logo-design-bpo-review-smith-and-diction-poster2-badge.png"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {
+        "https://bpando.org/wp-content/uploads/PHS-Bloom-Dark-Green-on-Mint.png": {
+          "url": "https://bpando.org/wp-content/uploads/PHS-Bloom-Dark-Green-on-Mint.png",
+          "paths": [
+            [
+              "设计",
+              "PHS 200 周年"
+            ]
+          ],
+          "tags": [
+            "标志设计"
+          ],
+          "brands": []
+        }
+      }
+    },
+    {
+      "id": "fluoro-young-barbican-20261130",
+      "title": "Fluoro© 给 Young Barbican 刷上「新媚俗」：旧式促销标语气质，配高饱和撞色",
+      "name": "Young Barbican",
+      "category": "品牌设计",
+      "secondary": "广告设计",
+      "region": "英国",
+      "studio": "Fluoro©",
+      "date": "2026.11.30 报道",
+      "summary": "Young Barbican 是巴比肯中心面向 16—29 岁的免费会员计划，提供 6 英镑的电影、展览、音乐会与剧场票。Fluoro© 的任务是把「机构对年轻人讲话」改成「年轻人能在里面看到自己」，切入点叫「文化指纹」：找真实使用这个空间的人，梳理他们的喜好、亚文化与巴比肯如何容纳这些差异。视觉上刻意做得吵闹——新媚俗（neo-kitsch）、过饱和撞色、白色粗字从尖刺气泡里炸出来，直接借用旧式「清仓甩卖」标语的语法。核心是一支主片《A Day at the Barbican》：把粗野主义建筑当作乐器，在中心各处收音做配乐，用模拟质感的拍摄与层叠旁白，让人把建筑看成穿行其中的年轻人的「活人肖像」。设计师 Grace Mostyn 的说法是，这一代人长在互联网上，对抛光过的说服天然怀疑，所以宁可把话说白，用「COME AS YOU ARE」换信任。",
+      "source": "It's Nice That",
+      "url": "https://www.itsnicethat.com/articles/fluoro-young-barbican-graphic-design-project-301126",
+      "note": "报道日 11 月 30 日；项目上线时间文中未给出具体日期。",
+      "kind": "项目报道",
+      "images": [
+        "https://m.itsnicethat.com/original_images/fluoro-young-barnican-graphic-design-itsnicethat-9.png",
+        "https://m.itsnicethat.com/original_images/fluoro-young-barnican-graphic-design-itsnicethat-11.png",
+        "https://m.itsnicethat.com/original_images/fluoro-young-barnican-graphic-design-itsnicethat-12.png"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {
+        "https://m.itsnicethat.com/original_images/fluoro-young-barnican-graphic-design-itsnicethat-11.png": {
+          "url": "https://m.itsnicethat.com/original_images/fluoro-young-barnican-graphic-design-itsnicethat-11.png",
+          "paths": [
+            [
+              "设计",
+              "Young Barbican"
+            ]
+          ],
+          "tags": [
+            "海报设计",
+            "视觉设计"
+          ],
+          "brands": []
+        }
+      }
+    },
+    {
+      "id": "nhm-wayfinding-20261130",
+      "title": "DNCO 给自然史博物馆做导视：五个色区、简化平面图，把标识做成展柜的黄铜与深色金属",
+      "name": "Natural History Museum wayfinding",
+      "category": "视觉设计",
+      "secondary": "品牌设计",
+      "region": "英国",
+      "studio": "DNCO + Endpoint（分区）+ Standard 8（方向牌制作）",
+      "date": "2026.11.30 报道",
+      "summary": "自然史博物馆去年接待 710 万人，是英国访问量最高的场馆；建筑从 1881 年 Alfred Waterhouse 设计以来不断加建，画廊、走廊与扩建连成一片。DNCO 的导视先从减法开始：像伦敦地铁一样用五个高饱和色区把馆舍切成可管理的块（分区由 Endpoint 制定），再用统一的地图与标识系统串起来。研究发现按真实建筑绘制的平面图只会让人更迷糊，于是改用只保留必要信息的简化平面。所有构件都要适配一级保护建筑：吊顶牌、方向牌与全新的展厅识别牌，样式参考馆内历史展柜的黄铜框与深色金属，与陶土色的哥特复兴立面相处。方向牌与 Standard 8 合作，留出可替换的信息条，临时展览不必挤占主指引；牌面用可拆卸的蜂窝板，馆内团队可自行更换。执行创意总监 Patrick Eley 的比喻是「像给蚁群做导视，只不过蚂蚁都是七岁、穿荧光背心、全在找恐龙」。",
+      "source": "Creative Boom",
+      "url": "https://www.creativeboom.com/news/why-the-natural-history-museums-new-wayfinding-is-signage-for-the-ages/",
+      "note": "报道日 11 月 30 日；项目已在馆内启用，完整施工周期文中未给出。",
+      "kind": "项目报道",
+      "images": [
+        "https://media.creativeboom.com/c2e311a7-114b-4d3b-8677-0dc5d3a1e3e2/conversions/ee388764cee839f38445259008ee7c24b2f39edd-medium.webp",
+        "https://media.creativeboom.com/5f57e832-9cb4-4b92-8089-bf198d19795e/conversions/deadc29e34148786273137a01d8494aab53b912f-medium.webp",
+        "https://media.creativeboom.com/a79760e4-dce7-44bb-ac39-dd57d8e034c9/conversions/7ceb07400f6171f2e8c137321de13ce8263e531d-medium.webp"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {
+        "https://media.creativeboom.com/5f57e832-9cb4-4b92-8089-bf198d19795e/conversions/deadc29e34148786273137a01d8494aab53b912f-medium.webp": {
+          "url": "https://media.creativeboom.com/5f57e832-9cb4-4b92-8089-bf198d19795e/conversions/deadc29e34148786273137a01d8494aab53b912f-medium.webp",
+          "paths": [
+            [
+              "设计",
+              "Natural History Museum 导视"
+            ]
+          ],
+          "tags": [
+            "视觉设计"
+          ],
+          "brands": []
+        }
+      }
+    },
+    {
+      "id": "typefaces-nov-2026-20261130",
+      "title": "11 月新字体：从车站翻牌屏里长出的 Foundry Lineu，和一页放不下的独立字体索引",
+      "name": "2026 年 11 月新字体",
+      "category": "字体设计",
+      "secondary": "版式设计",
+      "region": "多国",
+      "studio": "Lineu（Stuart de Rozario、David Quay）；Urca（Naipe）；Inkwell（Monotype）；Yestagon（Typeland）等",
+      "date": "2026.11.30 报道",
+      "summary": "Creative Boom 的月度字体盘点里，最直接的一套是 Foundry Lineu：Stuart de Rozario 与 David Quay 把车站信息屏、LED 与点阵字的视觉语言做成展示字体，建立在 7×6 网格上，样式可叠、可互锁，方便叠色与做图案；四个字重各配斜体，另有箭头、心形与「www」连字，发布活动由曼彻斯特 Studio Up North 做。Urca 来自巴塞罗那 Naipe Foundry 的 Álvaro Franca 与 Felipe Casaprima，取名自里约的 Urca 半岛，高对比无衬线，面向美妆与时尚品牌。Inkwell 是 Jonathan Hoefler 2004 年为自婚礼地图起的钢笔画字族，二十多年后由 Monotype 的 Jordan Bell 补了四个新成员：Antique、Formal、Chancery 与 Ornaments。Typeland 的 Vaibhav Singh 与 Alessia Mazzarella 则把刊物封面字扩成 Yestagon 家族，软硬两系各六档宽度，只做一个字重。另一个消息是独立字体索引 MegaMegaTypeType 上线，由曼彻斯特 Love & Logic 的 Angela Roche 整理，已收录 Displaay、CoType、Blaze、OHNO、Pangram Pangram、Suitcase 与 Dalton Maag。",
+      "source": "Creative Boom",
+      "url": "https://www.creativeboom.com/news/best-new-typefaces-november-2026/",
+      "note": "报道日 11 月 30 日；属月度汇总，各字体具体发布日未逐一给出，价格以各家页面为准。",
+      "kind": "行业汇总",
+      "images": [
+        "https://media.creativeboom.com/1496feeb-8c26-4f75-b95a-5c422a86d6ee/conversions/6d915878e205046d4809fb7edbcb2a76b761139f-medium.webp",
+        "https://media.creativeboom.com/095386fb-93da-4c3f-97f3-5a3a1c5a3c97/conversions/e16d74bac63d9cba7df6ca1f33cd2f021ee3d06c-medium.webp"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {}
+    }
+  ]
+}

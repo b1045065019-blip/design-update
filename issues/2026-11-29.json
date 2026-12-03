@@ -1,0 +1,214 @@
+{
+  "date": "2026-11-29",
+  "id": "2026-11-29",
+  "label": "正式刊 016（补发）",
+  "window_start": "2026-11-26",
+  "window_end": "2026-11-28",
+  "coverage": "内容范围：2026.11.26—11.28（三个完整自然日）｜5 条，按项目去重。本期为名义刊日 2026-11-29 的补发，实际生成于 12 月 4 日，保留原刊日与连续窗口。收录 Play Studio 的更年期健康品牌 Midi、A.G. Cook 的《The Soulbreaker Codex》、Fiona Quadri 的伦敦广告牌项目、贝尔法斯特 Pattern Coffee 与 Rachel Whiteread 的 2027 Brit 奖杯。品牌报道日与官方发布日分别标注；未核实到的上线时间不做推测。",
+  "published_on": "2026-12-04",
+  "source_failures": [
+    "扫描 19 个来源、160 条候选；候选上限被机构首页导航占满，改按 scan-cache.json 分来源候选与媒体 RSS/首页核对，只读入选正文。Canva Newsroom 返回 403；Design360° 本期不可用。",
+    "Brand New 自动 feed 仍指向旧 The Follow-up 播客条目（2022—2024 年日期），未作为本期候选；改用其公开首页核对，窗口内无新品牌项目。",
+    "标志情报局对脚本请求返回防火墙页，改用浏览器逐篇读取；其 RSS 中 11 月 30 日发布的 Etam 与 12 月 1 日发布的 photoism 两条，正文配图上传时间为 9 月与 7 月，无法确认是否窗口内首发，未收入。",
+    "It's Nice That 首页 feed 已失效（404），改为解析当前首页与文章页；Dezeen、The Dieline、Print、Creative Boom、BP&O 用 RSS 核对日期。"
+  ],
+  "articles": [
+    {
+      "id": "midi-playstudio-20261126",
+      "title": "Play Studio 给更年期健康品牌 Midi 换上抗议式视觉：粗黑字、电光粉和两个方角的「i」",
+      "name": "Midi",
+      "category": "品牌设计",
+      "secondary": "字体设计",
+      "region": "美国",
+      "studio": "Play Studio（旧金山／布鲁克林）+ Joseph Dennis（字体）",
+      "date": "2026.11.26 报道",
+      "summary": "Midi 是 2021 年成立于帕洛阿尔托的女性健康虚拟诊疗品牌，主打围绝经期与更年期，后来扩展到自有品牌药物。Play Studio 为其重做视觉与语言识别：字标从原先纤细的衬线字改为厚重、字距很紧的无衬线体，两个「i」用方角构造，成为贯穿系统的图形母题，寓意女性站直、不被挪动。品牌字体由 Play 与字体设计师 Joseph Dennis 合作，基于 ABC Dinamo 的 Repro 做可变字体，能从广阔有力的展示标题连续切到更克制的信息排版。配色以黑白为底，主色是电光粉（#F95AB7）搭配高饱和辅助色，用来表达「不示弱」而不是甜美。摄影刻意避开夕阳、瑜伽、白大褂这类医疗套话，改用近距离裁切与不修饰的日常场景谈脱发、偏头痛和失眠；应用覆盖包装、处方药瓶、运输箱和整站数字体验，连药片包装也纳入系统。",
+      "source": "BP&O",
+      "url": "https://bpando.org/2026/11/26/play-studio-midlife-womens-healthcare-brand-midi-identity-protest/",
+      "note": "报道日 11 月 26 日；官方全面切换时间文中未给出。配图为 BP&O 评论用图。",
+      "kind": "项目报道",
+      "images": [
+        "https://bpando.org/wp-content/uploads/Midi-Play-Studio-brand-identity-design-bpo-review-logo-wordmark.jpeg",
+        "https://bpando.org/wp-content/uploads/Midi-Play-Studio-brand-identity-design-bpo-review-campaign-messsage.jpeg",
+        "https://bpando.org/wp-content/uploads/Midi-Play-Studio-brand-identity-design-bpo-review-bottle-packaging.jpeg"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {
+        "https://bpando.org/wp-content/uploads/Midi-Play-Studio-brand-identity-design-bpo-review-logo-wordmark.jpeg": {
+          "url": "https://bpando.org/wp-content/uploads/Midi-Play-Studio-brand-identity-design-bpo-review-logo-wordmark.jpeg",
+          "paths": [
+            [
+              "设计",
+              "Midi"
+            ]
+          ],
+          "tags": [
+            "标志设计"
+          ],
+          "brands": []
+        },
+        "https://bpando.org/wp-content/uploads/Midi-Play-Studio-brand-identity-design-bpo-review-campaign-messsage.jpeg": {
+          "url": "https://bpando.org/wp-content/uploads/Midi-Play-Studio-brand-identity-design-bpo-review-campaign-messsage.jpeg",
+          "paths": [
+            [
+              "设计",
+              "Midi"
+            ]
+          ],
+          "tags": [
+            "视觉设计",
+            "品牌设计"
+          ],
+          "brands": []
+        }
+      }
+    },
+    {
+      "id": "soulbreaker-codex-20261126",
+      "title": "A.G. Cook 的《The Soulbreaker Codex》：一本伪装成游戏手册、靠书签让静图动起来的书",
+      "name": "The Soulbreaker Codex",
+      "category": "版式设计",
+      "secondary": "视觉设计",
+      "region": "英国",
+      "studio": "Jacob Hulmston + Martin Uhrecký（设计）；Luke Gearing 撰文，A.G. Cook 编辑",
+      "date": "2026.11.26 报道",
+      "summary": "这本书与 Gustaf Holtenäs 执导的 A.G. Cook《Soulbreaker》MV 并行开发，被设计成一件来自遥远未来的器物：编年三个纪元（公元 1000、2000、3000 年）里的错置现象，塞进秘传图示、自立体视差图（autostereogram）、赛博文本与荧光粉波形，用编号、时间戳和隐藏图像串成解谜叙事。形式上它借桌游规则书与世界构建设定集的结构，又保持「没有单一用途」的独立物件感；设计参考的是黄页、机械师手册、爆炸图零件目录和 McMaster-Carr、Uline 这类邮购目录——第一眼普通、越翻越密。随书书签是一层 barrier-grid 光栅片，压在页面上能让静态图看起来在动，把印刷物才做得到的体验留在纸上。设计师称其为 ergodic literature 的一次当代实践：读者必须动手、解码，才能读完。",
+      "source": "It's Nice That",
+      "url": "https://www.itsnicethat.com/articles/jacob-hulmston-martin-uhrecky-the-soulbreaker-codex-graphic-design-publication-project-261126",
+      "note": "报道日 11 月 26 日；书已在 Britpop 官方商店发售，印量与定价文中未给出。",
+      "kind": "项目报道",
+      "images": [
+        "https://m.itsnicethat.com/original_images/ag-cook-soulbreaker-publication-itsnicethat-4.png"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {
+        "https://m.itsnicethat.com/original_images/ag-cook-soulbreaker-publication-itsnicethat-4.png": {
+          "url": "https://m.itsnicethat.com/original_images/ag-cook-soulbreaker-publication-itsnicethat-4.png",
+          "paths": [
+            [
+              "设计",
+              "The Soulbreaker Codex"
+            ]
+          ],
+          "tags": [
+            "版式设计",
+            "视觉设计"
+          ],
+          "brands": []
+        }
+      }
+    },
+    {
+      "id": "fiona-quadri-abundance-20261126",
+      "title": "Fiona Quadri 把伦敦 20 块广告牌换成街区拼贴：Buildhollywood「Your Space Or Mine」新作",
+      "name": "Abundance of Being",
+      "category": "广告设计",
+      "secondary": "视觉设计",
+      "region": "英国",
+      "studio": "Fiona Quadri + Buildhollywood",
+      "date": "2026.11.26 报道",
+      "summary": "伦敦视觉艺术家 Fiona Quadri 受户外媒体公司 Buildhollywood 委托，在其「Your Space Or Mine」计划下做了横跨 20 个广告位、覆盖多个街区的《Abundance of Being》。她的出发点是：广告牌占据大量日常视觉面积，却几乎只在卖东西。作品延续她记录日常空间与人群的拼贴方法，每张都回应具体站点，画面里出现 Brixton Market、Vortex Jazz Club、Black Cultural Archives、Maks News Shop、House Against Hate 等本地店铺与组织，主题涉及住房抗议、酷儿身份、社区与集体行动。创作前她逐站踏勘、积累观察速写，也有像 West India Dock 的 Street Party 那样复用苏丹募款活动旧作的片段；她把这套方法叫「自己的马赛克实践」，用既有经验与记忆的碎片想象一个共同世界。视觉上是彻底的极繁：色彩、字体、人物与空间全部叠满，用来呈现伦敦离散、酷儿与多元社群的厚度。",
+      "source": "It's Nice That",
+      "url": "https://www.itsnicethat.com/articles/fiona-quadri-the-abundance-of-being-art-project-261126",
+      "note": "报道日 11 月 26 日；项目为 Buildhollywood 委托的公共艺术计划，非商业广告投放。",
+      "kind": "项目报道",
+      "images": [
+        "https://m.itsnicethat.com/original_images/jam_afternoon.png",
+        "https://m.itsnicethat.com/original_images/7_UtK8roC.jpg",
+        "https://m.itsnicethat.com/original_images/14_4_sheet_poster_50__final_size_4mm_bleed.png"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {
+        "https://m.itsnicethat.com/original_images/7_UtK8roC.jpg": {
+          "url": "https://m.itsnicethat.com/original_images/7_UtK8roC.jpg",
+          "paths": [
+            [
+              "设计",
+              "Abundance of Being"
+            ]
+          ],
+          "tags": [
+            "视觉设计",
+            "海报设计"
+          ],
+          "brands": []
+        }
+      }
+    },
+    {
+      "id": "pattern-coffee-20261126",
+      "title": "设计工作室自己当客户：贝尔法斯特 Fluent Format 的 Pattern Coffee 用同形纸套换批次",
+      "name": "Pattern Coffee",
+      "category": "包装设计",
+      "secondary": "品牌设计",
+      "region": "英国（北爱尔兰）",
+      "studio": "Fluent Format（David Lewis、Andile Cebekhulu）",
+      "date": "2026.11.26 报道",
+      "summary": "Fluent Format 创始人 David Lewis 与开发负责人 Andile Cebekhulu 用业余时间做了自己的精品咖啡品牌 Pattern，定位「Your daily sweet spot」。两人先花九个月四处找豆、试豆，确认机会后才决定做品牌。包装的关键动作是放弃常见铁罐：他们做了一种与咖啡袋轮廓完全同形的纸套，袋型不变，每批豆用不同视觉的纸套区分，货架识别与厨房台面观感被放在同等位置。品牌没有投传统广告，靠跑步俱乐部、健身房、炸鸡店快闪和草根橄榄球（含女子赛事、学校与大学）赞助滚起来，也支持 Cancer Fund for Children。语气上刻意反精品咖啡的专家腔，强调不懂风味轮和粉水比也可以喝。两人目前不从中取薪，收入全部回投品牌，只给自己添了一台在各处快闪出摊的 La Marzocco Linea Mini。",
+      "source": "Creative Boom",
+      "url": "https://www.creativeboom.com/insight/pattern-coffee-is-what-happens-when-a-belfast-branding-studio-becomes-its-own-client/",
+      "note": "报道日 11 月 26 日；品牌为工作室自营副业，非客户委托项目。",
+      "kind": "项目报道",
+      "images": [
+        "https://media.creativeboom.com/80ebe7fe-5f6d-4736-86ab-22549e245b62/conversions/141c0c6f22c52e889863290d7c22af4d016ef440-medium.webp",
+        "https://media.creativeboom.com/6f92380c-5fb0-41d5-b846-10f1d0dd2c5f/conversions/39cb0e88c6ad9a4f835a69c3b4b88a372279ce70-medium.webp",
+        "https://media.creativeboom.com/8076dac7-7687-41e8-a39b-a525b0d7bd6f/conversions/ef79e7d0ebca25cc091e0efa07d87a48120aa2e7-medium.webp"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {
+        "https://media.creativeboom.com/80ebe7fe-5f6d-4736-86ab-22549e245b62/conversions/141c0c6f22c52e889863290d7c22af4d016ef440-medium.webp": {
+          "url": "https://media.creativeboom.com/80ebe7fe-5f6d-4736-86ab-22549e245b62/conversions/141c0c6f22c52e889863290d7c22af4d016ef440-medium.webp",
+          "paths": [
+            [
+              "设计",
+              "Pattern Coffee"
+            ]
+          ],
+          "tags": [
+            "包装设计"
+          ],
+          "brands": []
+        }
+      }
+    },
+    {
+      "id": "whiteread-brit-award-20261127",
+      "title": "Rachel Whiteread 的 2027 Brit 奖杯：银色树脂上打满孔洞，把雕像的「内部」翻到表面",
+      "name": "Brit Awards trophy 2027",
+      "category": "视觉设计",
+      "secondary": "产品设计",
+      "region": "英国",
+      "studio": "Rachel Whiteread",
+      "date": "2026.11.27 报道",
+      "summary": "Brit Awards 从 1992 年起每年请一位创作者重做奖杯。2027 年这尊由 Rachel Whiteread 设计：保留传统的不列颠尼亚戴盔武士形象，用树脂浇成银色，全身开孔，让观者直接看到雕像内部的空腔。她以浇筑楼梯、棚屋等日常建筑形态、展示负空间闻名，这次把同一方法用在奖杯上，并称「我把雕像的内部暴露出来，就像艺术家对待自己的音乐」。颁奖礼定于 2027 年 2 月 27 日在曼彻斯特 Co-op Live 举行；此前 Matthew Williamson 为移师曼彻斯特做过琥珀色、引用工蜂城徽的版本，更早的奖杯设计者包括 Zaha Hadid 与 Anish Kapoor。",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/11/27/rachel-whiteread-2027-brit-award-trophy/",
+      "note": "报道日 11 月 27 日；奖杯将于 2027 年 2 月颁奖礼使用。首图为奖杯产品照，另有艺术家肖像未收入。",
+      "kind": "项目报道",
+      "images": [
+        "https://static-2026.dezeen.com/uploads/2026/11/brit-award-2026-rachel-whiteread-news-sq.jpg"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {
+        "https://static-2026.dezeen.com/uploads/2026/11/brit-award-2026-rachel-whiteread-news-sq.jpg": {
+          "url": "https://static-2026.dezeen.com/uploads/2026/11/brit-award-2026-rachel-whiteread-news-sq.jpg",
+          "paths": [
+            [
+              "设计",
+              "Brit Awards 2027 奖杯"
+            ]
+          ],
+          "tags": [
+            "视觉设计"
+          ],
+          "brands": []
+        }
+      }
+    }
+  ]
+}
