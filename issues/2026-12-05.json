@@ -1,0 +1,659 @@
+{
+  "date": "2026-12-05",
+  "id": "2026-12-05",
+  "label": "正式刊 018（补发）",
+  "window_start": "2026-12-02",
+  "window_end": "2026-12-04",
+  "coverage": "内容范围：2026.12.02—12.04（三个完整自然日）｜13 条，按项目去重。本期为名义刊日 2026-12-05 的补发，实际生成于 12 月 7 日，保留原刊日与连续窗口。收录 Alpha Bank 与 Pentagram 的硬币符号重绘、Byron Burgers、Tauranga、Different、Gob、LOT61 咖啡包装、Suki OS 与 Art&Graft 的发布片、Estefan Richter 与 Studio Vacarme 两个平面设计专题、Cursor 更名 Grok Build 的字体统一、新加坡 ASEAN60 标志、韩国 Home&Shopping 换标，以及微软 Autopilot 的 AI 角色设计方法。报道日与官方发布日分开标注；跨媒体同项目只留一条。",
+  "published_on": "2026-12-07",
+  "source_failures": [
+    "扫描 19 个来源、160 条候选；候选上限仍被机构首页导航占满，改按 scan-cache.json 分来源候选、RSS 与媒体当前首页核对，只读入选正文。Canva Newsroom 返回 URLError。",
+    "Brand New 自动 feed 仍是旧 The Follow-up 播客条目，未采用；改用 12 月 7 日抓取的当前公开首页核对，窗口内为 12 月 2—4 日的 5 个项目（另有 Friday Likes 汇总未收）。其 Reviewed 正文有订阅墙，只依据公开标题、日期、行业/标签与前后对比图，不臆测未公开细节。",
+    "标志情报局对脚本请求返回防火墙页，改用浏览器逐篇读取正文与配图；RSS 只给最近 10 条及截断提示。PAY ID 一文称新标自 2026 年 5 月 7 日起切换，与 12 月更新的表述冲突，未收入；ADFEST 新标为 10 月 1 日发布，属窗口外旧项目的新报道，未收入。",
+    "BP&O 的 Masani Pizza 条目与 11 月 5 日已刊项目重复，未重复收录；It's Nice That 12 月 1 日的同一项目报道也因窗口与去重未收。",
+    "It's Nice That 首页截至 12 月 3 日，未见 12 月 4 日新稿；Creative Boom 的 sitemap lastmod 与文章实际日期不一致，未按 lastmod 收录。"
+  ],
+  "articles": [
+    {
+      "id": "alpha-bank-20261203",
+      "title": "Alpha Bank 重绘古钱币符号：从 1972 年的标志到五字重双语字体",
+      "name": "Alpha Bank",
+      "category": "标志设计",
+      "secondary": "字体设计",
+      "region": "希腊",
+      "studio": "Pentagram",
+      "date": "2026.12.03 报道",
+      "summary": "Brand New 12 月 3 日以 Reviewed 收录希腊 Alpha Bank 的新识别，设计方 Pentagram。Alpha Bank 1879 年成立，在希腊有 200 多家网点；旧标志 1972 年启用，灵感来自银行收藏的一枚公元前 479—456 年埃伊纳岛银币（silver stater）。这次重绘保留银币中央轴线的简洁轮廓，把原本装在深蓝方块里的白色符号改成蓝色圆环内的线性图形，字标也从全大写无衬线改为首字母大写的 Alphabank。Pentagram 以符号为中心扩展出整套系统：五字重定制字体（希腊文与拉丁文双版本）、图标套件、导视、楼层数字与品牌图案；首个零售形象落地雅典 Kolonaki 支行。Brand New 未给项目上线日，12 月 3 日为报道日。",
+      "source": "Brand New",
+      "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_alpha_bank_by_pentagram.php",
+      "note": "报道日 12.03；Pentagram 项目页未标注发布日，1972 年是原标志年份，不是本次发布时间。",
+      "kind": "品牌项目报道",
+      "images": [
+        "https://www.underconsideration.com/brandnew/wp/wp-content/uploads/2026/12/alphabank_logo_before_after.png",
+        "https://pentagram-production.imgix.net/57d866f8-d76d-4943-9c77-6e9932d6cccc/DL_AlphaBank_01B.jpg?auto=compress%2Cformat&crop=entropy&fit=crop&fm=jpg&h=470&q=80&rect=4%2C0%2C2992%2C1870&w=900&s=d7250449af158d98f8b8fbc2f692a28a"
+      ],
+      "references": [
+        {
+          "name": "Pentagram：Alpha Bank",
+          "url": "https://www.pentagram.com/work/alpha-bank"
+        }
+      ],
+      "unavailable": false,
+      "collectionPlans": {
+        "https://pentagram-production.imgix.net/57d866f8-d76d-4943-9c77-6e9932d6cccc/DL_AlphaBank_01B.jpg": {
+          "url": "https://pentagram-production.imgix.net/57d866f8-d76d-4943-9c77-6e9932d6cccc/DL_AlphaBank_01B.jpg?auto=compress%2Cformat&crop=entropy&fit=crop&fm=jpg&h=470&q=80&rect=4%2C0%2C2992%2C1870&w=900&s=d7250449af158d98f8b8fbc2f692a28a",
+          "paths": [
+            [
+              "设计",
+              "Alpha Bank"
+            ]
+          ],
+          "tags": [
+            "标志设计",
+            "品牌设计"
+          ],
+          "brands": []
+        }
+      }
+    },
+    {
+      "id": "byron-burgers-20261202",
+      "title": "Byron Burgers 换掉宽体无衬线：新字标改走高对比衬线",
+      "name": "Byron",
+      "category": "标志设计",
+      "secondary": "品牌设计",
+      "region": "英国",
+      "studio": "Interstate Creative Partners",
+      "date": "2026.12.02 报道",
+      "summary": "Brand New 12 月 2 日以 Reviewed 收录英国汉堡连锁 Byron 的新标志与识别，设计方 Interstate Creative Partners。旧标志是加宽、全大写、笔画等粗的无衬线 BYRON，字距紧、整体偏现代快餐；新字标仍是全大写 BYRON，但换成高对比衬线，竖画粗、横画细，笔画端部带外扩的尖角与轻微弧度，放在奶油色底上、字色改为深海军蓝。Brand New 的公开标签覆盖 british、burger、restaurant、blue 等，显示应用会回到更传统的英式餐厅语气；公开画面只给字标前后对比，未展开包装与门店。报道日 12.02，项目上线日未注明。",
+      "source": "Brand New",
+      "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_byron_burgers_by_interstate.php",
+      "note": "报道日 12.02；Brand New 公开页只有字标前后对比，未给发布日。",
+      "kind": "品牌焕新报道",
+      "images": [
+        "https://www.underconsideration.com/brandnew/wp/wp-content/uploads/2026/11/Byron_Burgers_before_after.jpg"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {}
+    },
+    {
+      "id": "tauranga-20261202",
+      "title": "新西兰 Tauranga 启用定制字标：卷曲浪花长进字母骨架",
+      "name": "Tauranga NZ",
+      "category": "品牌设计",
+      "secondary": "字体设计",
+      "region": "新西兰",
+      "studio": "Guardians",
+      "date": "2026.12.02 报道",
+      "summary": "Brand New 12 月 2 日以 Noted 收录新西兰丰盛湾城市 Tauranga 的新城市品牌，设计方 Guardians。字标是全大写定制字体，米白色字落在深海军蓝底上；T、A、U、R、G 等字母的笔画被替换成卷曲的浪花或蕨芽形，字腔内部与字母外部共用同一条连续曲线，远看像一排起伏的海浪。右上角以小号 NZ 标注国家。Brand New 标签为 guardians、new zealand、proprietary type、swirl、wordmark，说明核心资产是专有字体与字标；公开画面只展示字标，未给完整应用系统或发布日。",
+      "source": "Brand New",
+      "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_tauranga_by_guardians.php",
+      "note": "报道日 12.02；公开页只有字标，未展示应用与发布日。",
+      "kind": "品牌项目报道",
+      "images": [
+        "https://www.underconsideration.com/brandnew/wp/wp-content/uploads/2026/12/tauranga_logo_new.png"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {
+        "https://www.underconsideration.com/brandnew/wp/wp-content/uploads/2026/12/tauranga_logo_new.png": {
+          "url": "https://www.underconsideration.com/brandnew/wp/wp-content/uploads/2026/12/tauranga_logo_new.png",
+          "paths": [
+            [
+              "设计",
+              "Tauranga"
+            ]
+          ],
+          "tags": [
+            "标志设计",
+            "字体设计"
+          ],
+          "brands": []
+        }
+      }
+    },
+    {
+      "id": "different-20261203",
+      "title": "软件品牌 Different 的字标：FF 连字被一条斜线切开",
+      "name": "Different",
+      "category": "标志设计",
+      "secondary": "字体设计",
+      "region": "未注明",
+      "studio": "Love and Money",
+      "date": "2026.12.03 报道",
+      "summary": "Brand New 12 月 3 日以 Noted 收录软件品牌 Different 的新标志，设计方 Love and Money。主字标是衬线全大写 DIFFERENT，两个 F 被处理成一组连字：横画被一条斜线切开并错位，形成类似不等号的缺口，远看仍能读成 FF；右侧另有一枚竖椭圆徽记，内嵌同款 F 单字，可作为独立图标使用。整套为黑白单色，公开画面只有字标与徽记。Brand New 标签为 illustration、italic、monogram、serif，说明还会延伸到插画与斜体用法；报道日 12.03，发布日未注明。",
+      "source": "Brand New",
+      "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_different_by_love_and_money.php",
+      "note": "报道日 12.03；公开页只有字标与徽记，未给发布日。",
+      "kind": "品牌项目报道",
+      "images": [
+        "https://www.underconsideration.com/brandnew/wp/wp-content/uploads/2026/12/different_logo_new.png"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {
+        "https://www.underconsideration.com/brandnew/wp/wp-content/uploads/2026/12/different_logo_new.png": {
+          "url": "https://www.underconsideration.com/brandnew/wp/wp-content/uploads/2026/12/different_logo_new.png",
+          "paths": [
+            [
+              "设计",
+              "Different"
+            ]
+          ],
+          "tags": [
+            "标志设计",
+            "字体设计"
+          ],
+          "brands": []
+        }
+      }
+    },
+    {
+      "id": "gob-20261204",
+      "title": "Gob 换标：绿色斜体大写 GOB 变成黑底上的连笔小写 gob",
+      "name": "Gob",
+      "category": "标志设计",
+      "secondary": "包装设计",
+      "region": "未注明",
+      "studio": "Walk A Thought",
+      "date": "2026.12.04 报道",
+      "summary": "Brand New 12 月 4 日以 Reviewed 收录消费品牌 Gob 的新标志与包装，设计方 Walk A Thought。旧标志是绿色、右倾、全大写的 GOB；新标志改成白色连笔小写 gob，三个字母由饱满的椭圆字腔连成一体，g 的降部向左下弯、b 的升部直立，整体像一组连续气泡，放在纯黑底上。Brand New 标签为 extended、ovals、packaging、wordmark，说明还涉及加宽字形与包装应用；公开画面只给字标前后对比，包装细节未公开。报道日 12.04，发布日未注明。",
+      "source": "Brand New",
+      "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_packaging_for_gob_by_walk_a_thought.php",
+      "note": "报道日 12.04；Brand New 正文有订阅墙，只据公开标题、标签与前后对比图。",
+      "kind": "品牌项目报道",
+      "images": [
+        "https://www.underconsideration.com/brandnew/wp/wp-content/uploads/2026/12/gob_logo_before_after.png"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {}
+    },
+    {
+      "id": "lot61-20261202",
+      "title": "LOT61 咖啡包装：把阿姆斯特丹学派砖墙变成手绘字标与风味色卡",
+      "name": "LOT61",
+      "category": "包装设计",
+      "secondary": "品牌设计",
+      "region": "荷兰",
+      "studio": "Smörgåsbord",
+      "date": "2026.12.02 报道",
+      "summary": "BP&O 12 月 2 日刊出 Lisa Cain 的包装评论，介绍阿姆斯特丹精品咖啡品牌 LOT61 由 Smörgåsbord 做的重塑。品牌 2013 年在 Kinkerstraat 开店，创始人 Adam Craig 有 15 年纽约咖啡吧经验，品牌自称生于悉尼、长于布鲁克林、在阿姆斯特丹烘焙。设计从 1910—1930 年阿姆斯特丹学派的砖砌住宅与装饰立面取形：手绘字标笔画粗细固定为 2:1；包装配色直接采用 World Coffee Research 感官词库对应各款豆子的风味，工作室称这在咖啡包装里是首次；咖啡袋做成厚实、接近砖块的手感，八枚图标区分冲煮方式，250ml 冷萃瓶的条形码绕瓶身与字标两端相接。Amsterdam Centraal 门店用回收废料制的赤陶砖呼应包装暖色。报道日 12.02，换装上线日文章未注明。",
+      "source": "BP&O",
+      "url": "https://bpando.org/2026/12/02/roots-before-rockets-lot61-coffee-packaging/",
+      "note": "报道日 12.02；文中未给项目完成日与换装上线日。",
+      "kind": "包装项目报道",
+      "images": [
+        "https://bpando.org/wp-content/uploads/lot61-coffee-packaging-smorgasbord-01.jpg",
+        "https://bpando.org/wp-content/uploads/lot61-coffee-packaging-smorgasbord-02.jpg",
+        "https://bpando.org/wp-content/uploads/lot61-coffee-bar-amsterdam-centraal-smorgasbord-01.jpg"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {
+        "https://bpando.org/wp-content/uploads/lot61-coffee-packaging-smorgasbord-01.jpg": {
+          "url": "https://bpando.org/wp-content/uploads/lot61-coffee-packaging-smorgasbord-01.jpg",
+          "paths": [
+            [
+              "设计",
+              "LOT61"
+            ]
+          ],
+          "tags": [
+            "包装设计",
+            "品牌设计"
+          ],
+          "brands": []
+        },
+        "https://bpando.org/wp-content/uploads/lot61-coffee-packaging-smorgasbord-02.jpg": {
+          "url": "https://bpando.org/wp-content/uploads/lot61-coffee-packaging-smorgasbord-02.jpg",
+          "paths": [
+            [
+              "设计",
+              "LOT61"
+            ]
+          ],
+          "tags": [
+            "包装设计",
+            "字体设计"
+          ],
+          "brands": []
+        },
+        "https://bpando.org/wp-content/uploads/lot61-coffee-bar-amsterdam-centraal-smorgasbord-01.jpg": {
+          "url": "https://bpando.org/wp-content/uploads/lot61-coffee-bar-amsterdam-centraal-smorgasbord-01.jpg",
+          "paths": [
+            [
+              "设计",
+              "LOT61"
+            ]
+          ],
+          "tags": [
+            "品牌设计",
+            "包装设计"
+          ],
+          "brands": []
+        }
+      }
+    },
+    {
+      "id": "suki-os-artgraft-20261202",
+      "title": "Suki OS 的品牌片：把「临床 AI」讲成文艺复兴画里的在场感",
+      "name": "Suki OS",
+      "category": "品牌设计",
+      "secondary": "视觉设计",
+      "region": "美国",
+      "studio": "Art&Graft",
+      "date": "2026.12.02 报道",
+      "summary": "Creative Boom 12 月 2 日报道，加州 Redwood City 的医疗 AI 公司 Suki 在 11 月发布 Suki OS（agentic operating system），请伦敦 Art&Graft 从策略、定位、文案一直做到 90 秒发布片与 campaign 工具包。品牌平台叫「Here to Health」，核心是 presence：既指在场，也借医生问诊时「这里疼吗？」的语言。视觉把历史医学图像与当代摄影并置，避免创业公司常见的空泛承诺；Art&Graft 没有重做 Suki 原有识别，而是扩展字体、色彩、图像、图形框与产品构图的规则，以 Figma 工具包交付。文章明确这个项目没有使用 AI 工具。报道日 12.02，Suki OS 发布为 11 月且未给具体日期。",
+      "source": "Creative Boom",
+      "url": "https://www.creativeboom.com/news/how-artgraft-made-clinical-ai-feel-human/",
+      "note": "报道日 12.02；Suki OS 于 11 月发布，具体日期文章未给。",
+      "kind": "品牌项目报道",
+      "images": [
+        "https://media.creativeboom.com/eddecc0e-99f9-48f9-90bf-7a92703abe75/conversions/f4c3692fdaa19507c5983b814c50e0f23cb6d403-medium.webp",
+        "https://media.creativeboom.com/ce207cb3-a4cc-40ec-a9a4-781ba61ff6a7/conversions/a8445fa99d96b337f4582e45abb831b123aa9bbf-medium.webp",
+        "https://media.creativeboom.com/c9f13a80-ee65-4e2a-9816-734481ea5bd5/conversions/bfd25035d8f819c6234b0bb318b1739ac6d8dd91-medium.webp"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {
+        "https://media.creativeboom.com/eddecc0e-99f9-48f9-90bf-7a92703abe75/conversions/f4c3692fdaa19507c5983b814c50e0f23cb6d403-medium.webp": {
+          "url": "https://media.creativeboom.com/eddecc0e-99f9-48f9-90bf-7a92703abe75/conversions/f4c3692fdaa19507c5983b814c50e0f23cb6d403-medium.webp",
+          "paths": [
+            [
+              "设计",
+              "Suki OS"
+            ]
+          ],
+          "tags": [
+            "品牌设计",
+            "广告设计"
+          ],
+          "brands": []
+        },
+        "https://media.creativeboom.com/ce207cb3-a4cc-40ec-a9a4-781ba61ff6a7/conversions/a8445fa99d96b337f4582e45abb831b123aa9bbf-medium.webp": {
+          "url": "https://media.creativeboom.com/ce207cb3-a4cc-40ec-a9a4-781ba61ff6a7/conversions/a8445fa99d96b337f4582e45abb831b123aa9bbf-medium.webp",
+          "paths": [
+            [
+              "设计",
+              "Suki OS"
+            ]
+          ],
+          "tags": [
+            "品牌设计",
+            "版式设计"
+          ],
+          "brands": []
+        },
+        "https://media.creativeboom.com/c9f13a80-ee65-4e2a-9816-734481ea5bd5/conversions/bfd25035d8f819c6234b0bb318b1739ac6d8dd91-medium.webp": {
+          "url": "https://media.creativeboom.com/c9f13a80-ee65-4e2a-9816-734481ea5bd5/conversions/bfd25035d8f819c6234b0bb318b1739ac6d8dd91-medium.webp",
+          "paths": [
+            [
+              "设计",
+              "Suki OS"
+            ]
+          ],
+          "tags": [
+            "品牌设计",
+            "广告设计"
+          ],
+          "brands": []
+        }
+      }
+    },
+    {
+      "id": "estefan-richter-20261203",
+      "title": "Estefan Richter 把地铁卡、时钟和邮票重新设计成几何练习",
+      "name": "Estefan Richter",
+      "category": "平面设计",
+      "secondary": "视觉设计",
+      "region": "巴西 / 荷兰",
+      "studio": "Estefan Richter（独立）",
+      "date": "2026.12.03 报道",
+      "summary": "It's Nice That 12 月 3 日刊出驻阿姆斯特丹的巴西平面设计师 Estefan Richter 作品专题。他的母题是时间与日常物件：为被数字化淘汰的地铁卡做重设计（MetroCard、Oyster、Suica 等），把 VHS/JVC 录像带标签、路牌、篮球架等收进《The City Object Compendium》；为荷兰邮政做一组几何邮票；还做过以时钟为题的动态图形，以及离家 20 天时为猫做的 zine。他自述受 Bráulio Amado、福田繁雄与 Tom Sachs 影响，喜欢把 routine 里被忽略的小东西提升到 fine art 的位置。专题按报道日计，作品完成时间分散在 2026 年。",
+      "source": "It's Nice That",
+      "url": "https://www.itsnicethat.com/articles/estefan-richter-graphic-design-discover-031226",
+      "note": "报道日 12.03；作品完成时间文章未逐项标注。",
+      "kind": "人物报道",
+      "images": [
+        "https://m.itsnicethat.com/original_images/estefan-richter-graphic-design-itsnicethat0_ClockDesigns-ezgif.com-video-t.gif?class=w828",
+        "https://m.itsnicethat.com/original_images/estefan-richter-graphic-design-itsnicethat0_Metro_Cards.png?class=w1080",
+        "https://m.itsnicethat.com/original_images/estefan-richter-graphic-design-itsnicethat0_NL_Post_Stamps.jpg?class=w1080"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {
+        "https://m.itsnicethat.com/original_images/estefan-richter-graphic-design-itsnicethat0_ClockDesigns-ezgif.com-video-t.gif": {
+          "url": "https://m.itsnicethat.com/original_images/estefan-richter-graphic-design-itsnicethat0_ClockDesigns-ezgif.com-video-t.gif?class=w828",
+          "paths": [
+            [
+              "设计",
+              "Clock Designs"
+            ]
+          ],
+          "tags": [
+            "平面设计",
+            "动态视觉"
+          ],
+          "brands": []
+        },
+        "https://m.itsnicethat.com/original_images/estefan-richter-graphic-design-itsnicethat0_Metro_Cards.png": {
+          "url": "https://m.itsnicethat.com/original_images/estefan-richter-graphic-design-itsnicethat0_Metro_Cards.png?class=w1080",
+          "paths": [
+            [
+              "设计",
+              "Metro Cards"
+            ]
+          ],
+          "tags": [
+            "平面设计",
+            "版式设计"
+          ],
+          "brands": []
+        },
+        "https://m.itsnicethat.com/original_images/estefan-richter-graphic-design-itsnicethat0_NL_Post_Stamps.jpg": {
+          "url": "https://m.itsnicethat.com/original_images/estefan-richter-graphic-design-itsnicethat0_NL_Post_Stamps.jpg?class=w1080",
+          "paths": [
+            [
+              "设计",
+              "NL Post Stamps"
+            ]
+          ],
+          "tags": [
+            "平面设计",
+            "标志设计"
+          ],
+          "brands": []
+        }
+      }
+    },
+    {
+      "id": "studio-vacarme-20261202",
+      "title": "Studio Vacarme 的「调情式」平面：精致字绘、天体符号与梦境配色",
+      "name": "Studio Vacarme",
+      "category": "平面设计",
+      "secondary": "视觉设计",
+      "region": "法国",
+      "studio": "Studio Vacarme",
+      "date": "2026.12.02 报道",
+      "summary": "It's Nice That 12 月 2 日刊出巴黎 Studio Vacarme 专题。工作室 2020 年由 Camille Roulant、Margaux Giron、Valentin Jabaud 创立，把方法称为「flirtatious」，常用纤细定制字绘、星体符号与古怪配色，业务覆盖文化机构识别、出版物、艺术指导、导视与 UI。自办杂志《Nombril》2023 年创刊，每期一个主题，第三期「Antephoria」刚出，沿用丝网印封面与实验版式；客户项目包括法国设计展 Exercices de Styles 的「多视角」识别，以及 Première Vision 2026 春夏色卡的碎片化扭曲字体与严格网格。专题按报道日计，项目时间未逐项标注。",
+      "source": "It's Nice That",
+      "url": "https://www.itsnicethat.com/articles/studio-vacarme-graphic-design-discover-021226",
+      "note": "报道日 12.02；《Nombril》第三期称「刚出」，未给具体日期。",
+      "kind": "人物报道",
+      "images": [
+        "https://m.itsnicethat.com/original_images/studio-vacarme-graphic-design-itsnicethat-1.jpg?class=w1080",
+        "https://m.itsnicethat.com/original_images/studio-vacarme-graphic-design-itsnicethat-4.jpg?class=w1080",
+        "https://m.itsnicethat.com/original_images/studio-vacarme-graphic-design-itsnicethat-6.jpg?class=w1080"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {}
+    },
+    {
+      "id": "grok-build-cursor-20261203",
+      "title": "Cursor 更名 Grok Build：图标不变，品牌字体统一为 Cursor Gothic",
+      "name": "Grok Build（原 Cursor）",
+      "category": "标志设计",
+      "secondary": "字体设计",
+      "region": "美国",
+      "studio": "Kimera（字体）/ Jon Vio（Grok 符号）",
+      "date": "2026.12.03 报道",
+      "summary": "标志情报局 12 月 3 日报道，SpaceX 与 Cursor 于 11 月 30 日宣布把双方 AI 编程产品统一到 Grok Build 品牌，这是 SpaceX 8 月 14 日完成收购 Anysphere 后的首次品牌整合。Cursor 桌面端更名为 Grok Build 桌面应用，保留原有 IDE、Agent 会话、云端 Agent 与第三方模型支持，也继续使用 Cursor 的箭头图标。变化主要在字体：Grok 与 Grok Build 统一采用慕尼黑 Kimera 为 Cursor 定制的无衬线 Cursor Gothic，该字体以 Waldenburg 为骨架、收窄比例并强化方正结构，还内置「Logo 连字」，可像打字一样调用标志并与周围文字自动对齐。Grok 的几何符号来自 Jon Vio 2025 年为 Grok 3 提出的「奇点」概念。宣布日 11.30，报道日 12.03。",
+      "source": "标志情报局",
+      "url": "https://www.logonews.cn/cursor-new-logo.html",
+      "note": "11 月 30 日宣布，12 月 3 日报道；宣布日在名义窗口外，按报道日收录并注明。",
+      "kind": "标志更新报道",
+      "images": [
+        "https://imgs.logonews.cn/uploads/2026/12/17fafb7f-3086-4e33-8471-449e2def69f9.png",
+        "https://imgs.logonews.cn/uploads/2026/12/dbe87d0e-b3be-4847-9adc-5aaf1f357d5d.png",
+        "https://imgs.logonews.cn/uploads/2026/12/7134f58a-cafe-4560-a4d4-9d7816f15f47.jpg"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {
+        "https://imgs.logonews.cn/uploads/2026/12/17fafb7f-3086-4e33-8471-449e2def69f9.png": {
+          "url": "https://imgs.logonews.cn/uploads/2026/12/17fafb7f-3086-4e33-8471-449e2def69f9.png",
+          "paths": [
+            [
+              "设计",
+              "Grok Build"
+            ]
+          ],
+          "tags": [
+            "标志设计",
+            "字体设计"
+          ],
+          "brands": []
+        },
+        "https://imgs.logonews.cn/uploads/2026/12/dbe87d0e-b3be-4847-9adc-5aaf1f357d5d.png": {
+          "url": "https://imgs.logonews.cn/uploads/2026/12/dbe87d0e-b3be-4847-9adc-5aaf1f357d5d.png",
+          "paths": [
+            [
+              "设计",
+              "Grok Build"
+            ]
+          ],
+          "tags": [
+            "标志设计",
+            "字体设计"
+          ],
+          "brands": []
+        },
+        "https://imgs.logonews.cn/uploads/2026/12/7134f58a-cafe-4560-a4d4-9d7816f15f47.jpg": {
+          "url": "https://imgs.logonews.cn/uploads/2026/12/7134f58a-cafe-4560-a4d4-9d7816f15f47.jpg",
+          "paths": [
+            [
+              "设计",
+              "Grok Build"
+            ]
+          ],
+          "tags": [
+            "标志设计",
+            "动态视觉"
+          ],
+          "brands": []
+        }
+      }
+    },
+    {
+      "id": "asean60-singapore-2027-20261203",
+      "title": "新加坡公布 ASEAN60 标志：稻穗向心放射，紫蓝红三色围成一圈",
+      "name": "ASEAN60 Singapore 2027",
+      "category": "标志设计",
+      "secondary": "活动视觉",
+      "region": "新加坡 / 东盟",
+      "studio": "新加坡政府（报道未署名设计方）",
+      "date": "2026.12.03 报道",
+      "summary": "标志情报局 12 月 3 日报道，新加坡公布 2027 年担任东盟轮值主席国期间使用的「ASEAN60」标志与主题「深化一体化，拓展伙伴关系」。2027 年正值东盟成立 60 周年；标志以东盟会徽的稻穗为中心，紫、蓝、红三色线条向外放射成一圈，字样「ASEAN60 SINGAPORE 2027」把周年、主席国与年份放在同一组。报道回顾：新加坡上次任主席国是 2018 年，用几何图形与「韧性与创新」主题；2026 年菲律宾以海洋为灵感。2027 年也是东盟与美国、加拿大、欧盟建交 50 周年，以及东盟与中日韩合作 30 周年。报道日 12.03；新加坡公布的具体日期文章写作「近日」，未注明。",
+      "source": "标志情报局",
+      "url": "https://www.logonews.cn/asean60-singapore-2027.html",
+      "note": "公布日仅写「近日」，不猜日期；只记报道日 12.03。",
+      "kind": "官方发布",
+      "images": [
+        "https://imgs.logonews.cn/uploads/2026/11/15848b84-bf32-4fbc-93a8-cf4ad87ba215.jpg",
+        "https://imgs.logonews.cn/uploads/2026/11/0da31679-a5c4-4cc5-b672-b6e2533ae847.jpg",
+        "https://imgs.logonews.cn/uploads/2026/11/4513d7e4-1e7d-4b0e-9046-d03147ea8393.jpg"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {
+        "https://imgs.logonews.cn/uploads/2026/11/15848b84-bf32-4fbc-93a8-cf4ad87ba215.jpg": {
+          "url": "https://imgs.logonews.cn/uploads/2026/11/15848b84-bf32-4fbc-93a8-cf4ad87ba215.jpg",
+          "paths": [
+            [
+              "设计",
+              "ASEAN60 Singapore 2027"
+            ]
+          ],
+          "tags": [
+            "标志设计",
+            "视觉设计"
+          ],
+          "brands": []
+        },
+        "https://imgs.logonews.cn/uploads/2026/11/0da31679-a5c4-4cc5-b672-b6e2533ae847.jpg": {
+          "url": "https://imgs.logonews.cn/uploads/2026/11/0da31679-a5c4-4cc5-b672-b6e2533ae847.jpg",
+          "paths": [
+            [
+              "设计",
+              "ASEAN60 Singapore 2027"
+            ]
+          ],
+          "tags": [
+            "标志设计",
+            "视觉设计"
+          ],
+          "brands": []
+        },
+        "https://imgs.logonews.cn/uploads/2026/11/4513d7e4-1e7d-4b0e-9046-d03147ea8393.jpg": {
+          "url": "https://imgs.logonews.cn/uploads/2026/11/4513d7e4-1e7d-4b0e-9046-d03147ea8393.jpg",
+          "paths": [
+            [
+              "设计",
+              "ASEAN60 Singapore 2027"
+            ]
+          ],
+          "tags": [
+            "标志设计",
+            "视觉设计"
+          ],
+          "brands": []
+        }
+      }
+    },
+    {
+      "id": "homeshopping-20261204",
+      "title": "Home&Shopping 更新标志：把冒号提成独立符号，& 改成韩文「앤」",
+      "name": "Home&Shopping（홈앤쇼핑）",
+      "category": "标志设计",
+      "secondary": "品牌设计",
+      "region": "韩国",
+      "studio": "DFY",
+      "date": "2026.12.04 报道",
+      "summary": "标志情报局 12 月 4 日报道，韩国电视购物与电商平台 Home&Shopping 更新企业形象，项目 2026 年 7 月启动，由韩国设计公司 DFY 负责。新标志把旧视觉里分散出现的冒号提取为独立品牌符号；英文「&」改成韩文「앤」，让名字能直接读作「홈앤쇼핑」。色彩把 2011 年的红色与 2025 年加入的紫、蓝合并；团队还做了立体符号与图形系统，覆盖电视、移动端与印刷。DFY 把这一定位为在既有资产上的优化，而不是全面重塑。报道日 12.04；具体上线日未注明。",
+      "source": "标志情报局",
+      "url": "https://www.logonews.cn/homeshopping-new-logo.html",
+      "note": "报道日 12.04；项目 2026 年 7 月启动，文章未给上线日。",
+      "kind": "品牌焕新报道",
+      "images": [
+        "https://imgs.logonews.cn/uploads/2026/07/202607291233399.png",
+        "https://imgs.logonews.cn/uploads/2026/07/2026072912373729.jpg",
+        "https://imgs.logonews.cn/uploads/2026/07/202607291237397.jpg"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {
+        "https://imgs.logonews.cn/uploads/2026/07/202607291233399.png": {
+          "url": "https://imgs.logonews.cn/uploads/2026/07/202607291233399.png",
+          "paths": [
+            [
+              "设计",
+              "Home&Shopping"
+            ]
+          ],
+          "tags": [
+            "标志设计",
+            "品牌设计"
+          ],
+          "brands": []
+        },
+        "https://imgs.logonews.cn/uploads/2026/07/2026072912373729.jpg": {
+          "url": "https://imgs.logonews.cn/uploads/2026/07/2026072912373729.jpg",
+          "paths": [
+            [
+              "设计",
+              "Home&Shopping"
+            ]
+          ],
+          "tags": [
+            "品牌设计",
+            "广告设计"
+          ],
+          "brands": []
+        },
+        "https://imgs.logonews.cn/uploads/2026/07/202607291237397.jpg": {
+          "url": "https://imgs.logonews.cn/uploads/2026/07/202607291237397.jpg",
+          "paths": [
+            [
+              "设计",
+              "Home&Shopping"
+            ]
+          ],
+          "tags": [
+            "包装设计",
+            "品牌设计"
+          ],
+          "brands": []
+        }
+      }
+    },
+    {
+      "id": "microsoft-autopilot-character-20261204",
+      "title": "微软谈 AI 角色设计：Autopilot 不画固定人形，用线条和动作交代状态",
+      "name": "Microsoft Autopilot / Copilot",
+      "category": "视觉设计",
+      "secondary": "动态视觉",
+      "region": "美国",
+      "studio": "Microsoft AI（Jeff Gipson）",
+      "date": "2026.12.04 报道",
+      "summary": "标志情报局 12 月 4 日刊出微软 AI 团队创意形象副总裁 Jeff Gipson 的署名文章，讲 Autopilot（前身 Scout）的角色设计。Autopilot 是 9 月 25 日随新版 Microsoft Copilot 发布的企业级 AI agent。Gipson 借迪士尼动画经验提出「用户是主角、AI 是助手」，因为人机交互没有预设剧本，团队放弃固定拟人形象，改用灵活的线条语言与动画表达任务状态、进度和需要人介入的时刻；重点从情感共鸣转向行为透明度与信任，让用户看懂并控制 AI 在做什么。文章配图为角色草图、形状系统与界面示意。产品发布日 9.25，文章刊发日 12.04。",
+      "source": "标志情报局",
+      "url": "https://www.logonews.cn/the-art-of-playing-a-supporting-role.html",
+      "note": "产品发布 9.25，文章刊发 12.04；按刊发日收录，不把文章当产品首发。",
+      "kind": "官方案例",
+      "images": [
+        "https://imgs.logonews.cn/uploads/2026/11/60264829-b478-4178-8725-6adfd82025e4.jpg",
+        "https://imgs.logonews.cn/uploads/2026/11/bec63977-780a-46ba-9195-9198690ff8f2.webp",
+        "https://imgs.logonews.cn/uploads/2026/11/2bb99fd4-61aa-4a66-8e28-8a720c38082c.webp"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {
+        "https://imgs.logonews.cn/uploads/2026/11/60264829-b478-4178-8725-6adfd82025e4.jpg": {
+          "url": "https://imgs.logonews.cn/uploads/2026/11/60264829-b478-4178-8725-6adfd82025e4.jpg",
+          "paths": [
+            [
+              "设计",
+              "Microsoft Autopilot"
+            ]
+          ],
+          "tags": [
+            "视觉设计",
+            "动态视觉"
+          ],
+          "brands": []
+        },
+        "https://imgs.logonews.cn/uploads/2026/11/bec63977-780a-46ba-9195-9198690ff8f2.webp": {
+          "url": "https://imgs.logonews.cn/uploads/2026/11/bec63977-780a-46ba-9195-9198690ff8f2.webp",
+          "paths": [
+            [
+              "设计",
+              "Microsoft Autopilot"
+            ]
+          ],
+          "tags": [
+            "视觉设计",
+            "动态视觉"
+          ],
+          "brands": []
+        },
+        "https://imgs.logonews.cn/uploads/2026/11/2bb99fd4-61aa-4a66-8e28-8a720c38082c.webp": {
+          "url": "https://imgs.logonews.cn/uploads/2026/11/2bb99fd4-61aa-4a66-8e28-8a720c38082c.webp",
+          "paths": [
+            [
+              "设计",
+              "Microsoft Autopilot"
+            ]
+          ],
+          "tags": [
+            "视觉设计",
+            "动态视觉"
+          ],
+          "brands": []
+        }
+      }
+    }
+  ]
+}
