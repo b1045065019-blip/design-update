@@ -1,0 +1,253 @@
+{
+  "date": "2026-12-11",
+  "id": "2026-12-11",
+  "label": "正式刊 020（补发）",
+  "window_start": "2026-12-08",
+  "window_end": "2026-12-10",
+  "coverage": "内容范围：2026.12.08—12.10（三个完整自然日）｜11 条，按项目去重。本期为名义刊日 2026-12-11 的补发，实际生成于 12 月 11 日，保留原刊日与连续完整窗口。收录纽约爱乐（JKR）、Campus（6D）、Bonniers Konsthall（Bold Scandinavia）、Store 260（Hoodzpah）、Spellbook（AREA 17）、Death Valley Nails（Studio Bookmark）、Ojala（Wedge）、MAOWOO（DXD Studio）、Burgez（Auge）、《西文字体》修订版中文版，以及 Prada 集团更名 1913 Group。报道日与项目上线日分开标注；标志情报局正文被防火墙拦截，Prada 一条只据公开标题与配图。",
+  "published_on": "2026-12-11",
+  "source_failures": [
+    "自动扫描 19 个来源、160 条候选；It's Nice That、Ideogram、LG2、日本设计中心 NDC 抓取失败（URLError / timeout），改用手工抓取当前首页、RSS 与分来源候选补查。",
+    "Brand New 自动 feed 仍指向旧 The Follow-up 播客条目，未采用；改用 12 月 11 日抓取的当前公开首页逐条核对日期，窗口内为 12 月 8—10 日的条目。其 Reviewed 正文有订阅墙，只依据公开标题、日期、行业/标签与公开前后对比图。",
+    "标志情报局文章页对脚本请求返回防火墙页，RSS 只给标题、日期与一张配图；Prada 更名一条只据公开标题与配图，未读正文。",
+    "BP&O 的 Masani Pizza、LOT61 等条目为 11 月已刊项目，未重复收录；Brand New 的 Visa 条目为 11 月 26 日已刊项目，也未收入。"
+  ],
+  "articles": [
+    {
+      "id": "ny-philharmonic-20261210",
+      "title": "纽约爱乐换标：NY PHIL 菱形组合退场，改成两行极窄大字",
+      "name": "New York Philharmonic",
+      "category": "标志设计",
+      "secondary": "品牌设计",
+      "region": "美国",
+      "studio": "Jones Knowles Ritchie（JKR）",
+      "date": "2026.12.10 报道",
+      "summary": "Brand New 12 月 10 日以 Reviewed 收录纽约爱乐（New York Philharmonic）的新标志与识别，设计方 Jones Knowles Ritchie（JKR）。公开前后对比：旧标把 NY 与 PHIL 排成旋转的菱形组合，词组沿对角线围成一圈；新标是黑底白字、两行堆叠的 NEW YORK / PHILHARMONIC，用极窄的加粗无衬线，行距与字距都压得很紧。公开标签含 proprietary type、condensed、uppercase、illustration、colorful、music，说明还有定制字体与插画延展。正文有订阅墙，未见上线日，只记报道日 12.10。",
+      "source": "Brand New",
+      "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_new_york_philharmonic_by_jkr.php",
+      "note": "报道日 12.10；只据公开标题、标签与前后对比图，未读订阅正文。",
+      "kind": "品牌项目报道",
+      "images": [
+        "https://www.underconsideration.com/brandnew/wp/wp-content/uploads/2026/12/NewYorkPhilharmonic2026_Logo_Before_After.png"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {}
+    },
+    {
+      "id": "campus-6d-20261209",
+      "title": "Campus 换标：黑色衬线字标改成天蓝几何无衬线",
+      "name": "Campus",
+      "category": "标志设计",
+      "secondary": "产品设计",
+      "region": "日本（公开标签 japan）",
+      "studio": "6D",
+      "date": "2026.12.09 报道",
+      "summary": "Brand New 12 月 9 日以 Reviewed 收录 Campus 的新标志与产品设计，设计方 6D。前后对比图：旧标是白底黑色的衬线 Campus，笔画带细衬脚、整体偏传统；新标换成淡蓝底上的天蓝色几何无衬线，字腔更圆、字距更紧，w 与 u 的连接处做了连字式处理。公开标签含 6D、blue、grotesk、japan、ligatures、sans serif、stationery、tight，说明字标延伸到文具与产品。正文有订阅墙，上线日未注明。",
+      "source": "Brand New",
+      "url": "https://www.underconsideration.com/brandnew/archives/new_logo_identity_and_product_design_for_campus_by_6d.php",
+      "note": "报道日 12.09；只据公开标签与前后对比图；产品上线日未注明。",
+      "kind": "品牌项目报道",
+      "images": [
+        "https://www.underconsideration.com/brandnew/wp/wp-content/uploads/2026/12/Campus_before_after.jpg"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {}
+    },
+    {
+      "id": "bonniers-konsthall-20261208",
+      "title": "Bonniers Konsthall 新字标：全大写窄体改成大小写混排的定制字",
+      "name": "Bonniers Konsthall",
+      "category": "标志设计",
+      "secondary": "品牌设计",
+      "region": "瑞典",
+      "studio": "Bold Scandinavia",
+      "date": "2026.12.08 报道",
+      "summary": "Brand New 12 月 8 日以 Reviewed 收录斯德哥尔摩艺术馆 Bonniers Konsthall 的新识别，设计方 Bold Scandinavia。前后对比：旧标是全大写、窄体、笔画平直的 BONNIERSKONSTHALL；新标改成 Bonniers Konsthall 大小写混排，字重更厚，K、N 等字母带斜切与锐角，字距收紧。公开标签含 bold scandinavia、museum、proprietary type、sharp、sweden、triangle，说明核心是定制字体，三角形是系统里的次级图形。正文有订阅墙，上线日未注明。",
+      "source": "Brand New",
+      "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_bonniers_konsthall_by_bold_scandinavia.php",
+      "note": "报道日 12.08；只据公开标签与前后对比图，未读订阅正文。",
+      "kind": "品牌项目报道",
+      "images": [
+        "https://www.underconsideration.com/brandnew/wp/wp-content/uploads/2026/12/bonnierskonsthall_logo_before_after.png"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {}
+    },
+    {
+      "id": "store-260-20261210",
+      "title": "Store 260 新标：两行堆叠的喇叭衬线，数字 2 的尾部上翘",
+      "name": "Store 260",
+      "category": "标志设计",
+      "secondary": "品牌设计",
+      "region": "未注明",
+      "studio": "Hoodzpah",
+      "date": "2026.12.10 报道",
+      "summary": "Brand New 12 月 10 日以 Noted 收录 Store 260 的新标志与识别，设计方 Hoodzpah。公开图是白底黑字的「Store / 260」两行堆叠：Store 用带喇叭形收笔的衬线，260 的数字同样带外张末端，2 的尾笔向上翘。公开标签含 flared serif、green、hoodzpah、number、store。正文有订阅墙，未见完整应用与上线日，只记报道日 12.10。",
+      "source": "Brand New",
+      "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_store_260_by_hoodzpah.php",
+      "note": "报道日 12.10；只据公开标签与字标图，未读订阅正文。",
+      "kind": "品牌项目报道",
+      "images": [
+        "https://www.underconsideration.com/brandnew/wp/wp-content/uploads/2026/12/store_260_logo_new.png"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {}
+    },
+    {
+      "id": "spellbook-area17-20261209",
+      "title": "Spellbook 换掉彩色宝石：新符号把 S 折成两段黑色菱形",
+      "name": "Spellbook",
+      "category": "标志设计",
+      "secondary": "品牌设计",
+      "region": "未注明",
+      "studio": "AREA 17",
+      "date": "2026.12.09 报道",
+      "summary": "Brand New 12 月 9 日以 Noted 收录 Spellbook 的新标志与识别，设计方 AREA 17。前后对比：旧标是黑底上的多色宝石（蓝、绿、黄、橙切面）加人文无衬线 Spellbook；新标改成白底、黑色几何符号——两个菱形折面拼出的 S 形，旁边是字重更重的无衬线 Spellbook。公开标签含 area 17、blackletter、green、monogram、proprietary type。正文有订阅墙，上线日未注明。",
+      "source": "Brand New",
+      "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_spellbook_by_area_17.php",
+      "note": "报道日 12.09；只据公开标签与前后对比图，未读订阅正文。",
+      "kind": "品牌项目报道",
+      "images": [
+        "https://www.underconsideration.com/brandnew/wp/wp-content/uploads/2026/12/spellbook_2026_logo_before_after.png"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {}
+    },
+    {
+      "id": "death-valley-nails-20261210",
+      "title": "Death Valley Nails 新包装：Orna 花体字标配沙漠色与仙人掌插画",
+      "name": "Death Valley Nails",
+      "category": "包装设计",
+      "secondary": "品牌设计",
+      "region": "美国",
+      "studio": "Studio Bookmark",
+      "date": "2026.12.10 报道",
+      "summary": "BP&O 12 月 10 日刊出 Emily Gosling 的评论，介绍奥斯汀 Studio Bookmark 为无毒指甲油品牌 Death Valley Nails 做的整体识别，范围包括包装、周边、网站、社交媒体与艺术指导。字标与标题用 Emily Jing Sum Chan 的 Orna，花体带新艺术曲线与 Blackletter 笔意；辅助字体是 ParaType 1991 年的笔刷手写体 Astron 与 Newlyn 的 Windsor 复刻 New Spirit。配色为 #C2662A、#C9BD45、#482A20、#EDE48C，瓶盖做古铜色，包装盒由 Studio On Fire 活版印刷，插画走牛仔、仙人掌与沙漠母题。报道日 12.10，换装上线日文章未注明。",
+      "source": "BP&O",
+      "url": "https://bpando.org/2026/12/10/studio-bookmark-death-valley-nails-brand-identity-design/",
+      "note": "报道日 12.10；文中未给换装上线日。",
+      "kind": "包装项目报道",
+      "images": [
+        "https://bpando.org/wp-content/uploads/Studio-Bookmark-Death-Valley-nails-brand-identity-design-bpo-review-packaging.png",
+        "https://bpando.org/wp-content/uploads/Studio-Bookmark-Death-Valley-nails-brand-identity-design-bpo-review-bottle.jpg"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {}
+    },
+    {
+      "id": "ojala-wedge-20261210",
+      "title": "Wedge 给冷冻食品 Ojala 做 rótulos 风格：请墨西哥招牌画师手写全部品名",
+      "name": "Ojala",
+      "category": "包装设计",
+      "secondary": "品牌设计",
+      "region": "加拿大 / 墨西哥",
+      "studio": "Wedge",
+      "date": "2026.12.10 报道",
+      "summary": "It's Nice That 12 月 10 日刊出蒙特利尔工作室 Wedge 为冷冻墨西哥食品品牌 Ojala 做的识别。团队从墨西哥街头手绘招牌 rótulos 取法，找到第三代招牌画师 Giovanni Bautista，把全部产品名与食材插画手工绘制，再扫描成数字资产；卖点文案用 Sign Painter 与 House Movement 两款手写体混排，保留不规则字距、投影与笔刷痕，配色浓烈。Wedge 称目标是「把灵魂带进来」而不是做新东西。报道日 12.10，上市日文章未注明。",
+      "source": "It's Nice That",
+      "url": "https://www.itsnicethat.com/articles/wedge-ojala-branding-project-101226",
+      "note": "报道日 12.10；品牌上市日文章未给。",
+      "kind": "包装项目报道",
+      "images": [
+        "https://m.itsnicethat.com/original_images/4-Wedge_Ojala_Quesadillas.png?class=w1080",
+        "https://m.itsnicethat.com/original_images/9-Wedge_Ojala_Tamales.png?class=w1080"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {}
+    },
+    {
+      "id": "maowoo-dxd-20261209",
+      "title": "MAOWOO 猫粮包装：把「毛兀」两个字画成一张猫脸",
+      "name": "MAOWOO（毛兀）",
+      "category": "包装设计",
+      "secondary": "标志设计",
+      "region": "中国",
+      "studio": "DXD Studio",
+      "date": "2026.12.09 报道",
+      "summary": "BP&O 12 月 9 日刊出 Lisa Cain 的评论，介绍深圳 DXD Studio 为猫粮品牌 MAOWOO 做的包装。设计从品牌名「毛兀」入手，把两个字的结构看成嘴与胡须，重画成一张表情放空的猫脸；系列用超大线稿、饱和色与模仿猫毛的条纹，罐盖印食物照片方便分辨口味；多罐装做成带提手的纸板提盒，借用烘焙包装的形式。品牌称想把产品放进现代城市家庭，兼顾生活美学与科学养猫。报道日 12.09，上市日未注明。",
+      "source": "BP&O",
+      "url": "https://bpando.org/2026/12/09/welcome-to-the-meowtrix-maowoo-cat-food-packaging/",
+      "note": "报道日 12.09；文中未给项目上线日。",
+      "kind": "包装项目报道",
+      "images": [
+        "https://bpando.org/wp-content/uploads/maowoo-cat-food-packaging-dxd-studio-bpo-review-cat-box.jpg",
+        "https://bpando.org/wp-content/uploads/maowoo-cat-food-packaging-dxd-studio-bpo-review-cat-can.jpg"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {}
+    },
+    {
+      "id": "burgez-auge-20261208",
+      "title": "Auge 给米兰汉堡店 Burgez 做金箔包装：超粗字标配三款反差字体",
+      "name": "Burgez",
+      "category": "品牌设计",
+      "secondary": "包装设计",
+      "region": "意大利",
+      "studio": "Auge Design",
+      "date": "2026.12.08 报道",
+      "summary": "BP&O 12 月 8 日刊出 Emily Gosling 的评论，介绍米兰与佛罗伦萨的 Auge Design 为米兰 smash burger 连锁 Burgez 重做的定位与视觉识别。主字标是装在粗框里的全大写超粗字，搭配 Compacta、Arial Narrow 与 Roslindale 三款字体形成编辑感反差；金色铝箔包装纸、酱包、罐与薯条盒共用一套模块网格，配色限定金、黑、白、红（#D99B36、#000000、#FFFFFF、#BF0000）。报道日 12.08，项目上线日未注明。",
+      "source": "BP&O",
+      "url": "https://bpando.org/2026/12/08/auge-smash-burger-burgez-brand-identity/",
+      "note": "报道日 12.08；文中未给项目上线日。",
+      "kind": "品牌项目报道",
+      "images": [
+        "https://bpando.org/wp-content/uploads/burgez-auge-branding-identity-design-bpo-review-wordfmark.jpeg",
+        "https://bpando.org/wp-content/uploads/burgez-auge-branding-identity-design-bpo-review-packaging.png"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {}
+    },
+    {
+      "id": "xiwen-ziti-revised-20261210",
+      "title": "《西文字体》修订版中文版上市：小林章原著，The Type 刘庆重译",
+      "name": "《西文字体：基础知识与用法》",
+      "category": "字体设计",
+      "secondary": "出版设计",
+      "region": "中国 / 日本",
+      "studio": "The Type / 湖南美术出版社",
+      "date": "2026.12.10 刊发",
+      "summary": "The Type 12 月 10 日刊出译者刘庆（Eric Q. Liu）为小林章《西文字体：基础知识与用法》修订版简体中文版写的译后记。新版以 2005、2008 年两本日文原著为基础大幅改写重编，由 The Type 策划引进、湖南美术出版社出版；译者借新版修正了旧译中未定型的术语（如把 counter 改译「字怀」）与部分人名译写（弗鲁提格）。简体中文版排版由译者本人完成，使用小林章监制的「翔鹤黑体」，以展示中西混排效果。刊发日 12.10，译后记正文写于 2026 年 3 月。",
+      "source": "The Type",
+      "url": "https://www.thetype.com/2026/12/28731/",
+      "note": "刊发日 12.10；书籍上市时间以文章表述为准，未另注具体日。",
+      "kind": "出版/字体报道",
+      "images": [
+        "https://www.thetype.com/wp-content/uploads/2026/06/XiwenZitiCover-flat-1500x938.png",
+        "https://www.thetype.com/wp-content/uploads/2026/06/XiwenZitiSample4-1500x1059.jpg"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {}
+    },
+    {
+      "id": "prada-1913-group-20261210",
+      "title": "Prada 集团更名 1913 Group：新名称与新标志启用",
+      "name": "1913 Group（原 Prada Group）",
+      "category": "标志设计",
+      "secondary": "品牌设计",
+      "region": "意大利",
+      "studio": "未注明",
+      "date": "2026.12.10 报道",
+      "summary": "标志情报局 12 月 10 日报道，意大利奢侈品集团 Prada Group 更名为 1913 Group，并启用新名称与新标志。公开配图是黑底白字的「1913 GROUP」字标，数字与字母同为无衬线大写、分两行排布。该站文章页对脚本请求返回防火墙页，本次只能核对公开标题、报道日期与 RSS 配图，未能读取正文细节（更名范围、生效日、设计方），不作推测。",
+      "source": "标志情报局",
+      "url": "https://www.logonews.cn/1913-group-new-logo.html",
+      "note": "报道日 12.10；正文被防火墙拦截，仅据公开标题与配图。",
+      "kind": "标志更新报道",
+      "images": [
+        "https://imgs.logonews.cn/uploads/2026/12/a430e167-6b32-4067-a11d-016c0d7f1c27.png_/fw/600"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {}
+    }
+  ]
+}

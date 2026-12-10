@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-08",
+  "id": "2026-12-08",
+  "label": "正式刊 019（补发）",
+  "window_start": "2026-12-05",
+  "window_end": "2026-12-07",
+  "coverage": "内容范围：2026.12.05—12.07（三个完整自然日）｜4 条，按项目去重。12 月 5—6 日为周末，主要来源无新稿，12 月 7 日（周一）集中发布。本期为名义刊日 2026-12-08 的补发，实际生成于 12 月 11 日，保留原刊日与连续完整窗口。收录 Caserne 的 Let's Grow Canada、Pentagram 的 Kyong Park Prize、No Ideas 的出版厂牌专题，以及荷兰 Metaal Flex 更名 pileo。Visa 的 Base Design 新识别是 11 月 24 日已刊项目的再次报道，未重复收录；标志情报局 12 月 7 日的 Google 品牌焕新分析属 11 月项目的后续解读，也未收入。",
+  "published_on": "2026-12-11",
+  "source_failures": [
+    "自动扫描 19 个来源、160 条候选；It's Nice That、Ideogram、LG2、日本设计中心 NDC 抓取失败（URLError / timeout），改用手工抓取当前首页、RSS 与分来源候选补查。",
+    "Brand New 自动 feed 仍指向旧 The Follow-up 播客条目，未采用；改用 12 月 11 日抓取的当前公开首页核对，窗口内为 12 月 7 日的条目。其 Reviewed 正文有订阅墙，只依据公开标题、日期、行业/标签与公开前后对比图。",
+    "标志情报局文章页对脚本请求返回防火墙页，12 月 7 日的 Google 品牌焕新分析未能读取正文，且属 11 月项目的后续解读，未收入。",
+    "Visa 的 Base Design 新识别（Brand New 12.07）与 11 月 26 日刊已收录的同一项目重复，未再收录；Google Earth、Translate 图标已在 11 月 26 日刊出现，本轮不重复。"
+  ],
+  "articles": [
+    {
+      "id": "lets-grow-canada-20261207",
+      "title": "Let's Grow Canada 新字标：CANADA 的 A 里长出枫叶",
+      "name": "Let's Grow Canada",
+      "category": "标志设计",
+      "secondary": "字体设计",
+      "region": "加拿大",
+      "studio": "Caserne",
+      "date": "2026.12.07 报道",
+      "summary": "Brand New 12 月 7 日以 Noted 收录加拿大活动品牌 Let's Grow Canada 的新识别，设计方 Caserne。公开主图是白底黑字、一行排开的全大写无衬线字标 LET'S GROW CANADA；CANADA 里的 A 字腔内嵌了枫叶形切口，Brand New 的公开标签含 canada、caserne、display font、icon、maple leaf。同一页另一张公开应用图是一支葡萄酒瓶，酒标用橙色块压黑色字标，旁边是酒杯与葡萄。正文有订阅墙，未给项目上线日与完整应用系统，报道日 12.07。",
+      "source": "Brand New",
+      "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_lets_grow_canada_by_caserne.php",
+      "note": "报道日 12.07；只据公开标题、标签、字标与公开酒标应用图，未读订阅正文。",
+      "kind": "品牌项目报道",
+      "images": [
+        "https://www.underconsideration.com/brandnew/wp/wp-content/uploads/2026/12/lets_grow_canada_logo_new.png",
+        "https://www.underconsideration.com/brandnew/archives/lets_grow_canada_wine_label.jpg"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {}
+    },
+    {
+      "id": "kyong-park-prize-20261207",
+      "title": "Kyong Park Prize 视觉：把 Storefront 早期档案的字形语言搬到今天",
+      "name": "Kyong Park Prize",
+      "category": "标志设计",
+      "secondary": "活动视觉",
+      "region": "美国",
+      "studio": "Pentagram",
+      "date": "2026.12.07 项目发布",
+      "summary": "Pentagram 12 月 7 日在 News 的 Work 分类发布 Kyong Park Prize 的视觉识别。项目页说明，这是为纪念 Storefront for Art and Architecture 而设的奖项所做的品牌识别，设计从 Storefront 最早的档案材料取形，把当年的字体与材料特征重新解释到当代语境；成果是一套既保留原始材料性格、又能生成新的表现主义形态的系统，覆盖数字与印刷应用。Storefront 1982 年由 Kyong Park 在曼哈顿下城创立，以独立、跨学科的实验平台著称。项目页未给上线日。",
+      "source": "Pentagram",
+      "url": "https://www.pentagram.com/work/kyong-park-prize",
+      "note": "12.07 项目页与 News 列表同日；项目完成日未注明。",
+      "kind": "品牌项目发布",
+      "images": [
+        "https://pentagram-production.imgix.net/0ebaef52-b4fb-4666-b23d-37699ed6a717/Storefront_KyongParkPrize_CaseStudy_06_A.png?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C2202%2C2550&w=640&s=7a0e93816b6be04c2ce31825d038f854",
+        "https://pentagram-production.imgix.net/68d86786-3491-4728-9add-60c715f57ab4/Storefront_KyongParkPrize_CaseStudy_00_Thumbnail.gif?auto=compress%2Cformat&crop=entropy&fit=crop&fm=jpg&h=470&q=80&rect=75%2C0%2C1360%2C850&w=900&s=8ad5b6664e3f6451eacd1744a5ece032"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {}
+    },
+    {
+      "id": "no-ideas-book-ideas-20261207",
+      "title": "No Ideas 做出版厂牌 Book Ideas：把书当成可以慢慢做的长项目",
+      "name": "No Ideas / Book Ideas",
+      "category": "平面设计",
+      "secondary": "出版设计",
+      "region": "美国",
+      "studio": "No Ideas",
+      "date": "2026.12.07 报道",
+      "summary": "It's Nice That 12 月 7 日刊出布鲁克林工作室 No Ideas 的专题。Devin Washburn 与 Phil DiBello 2018 年成立工作室，2025 年把大项目的利润再投入，做起自己的出版厂牌 Book Ideas，灵感来自 Actual Source、Draw Down Books 与 Dinamo。第一本书是 Erik Carter 的《Design Harder》，两人拿到完全的设计自由；另一本是给 Figma 做的 Config Zine 2026《Who Gets To Be Creative》，粉色螺旋装订，采用可从任意页开始的「round trip」结构。文中反复强调书需要时间，与追求速度的新工具形成对照。文章按报道日计。",
+      "source": "It's Nice That",
+      "url": "https://www.itsnicethat.com/articles/no-ideas-book-ideas-graphic-design-project-071226",
+      "note": "报道日 12.07；书中作品完成时间分散在 2023—2026。",
+      "kind": "人物/工作室报道",
+      "images": [
+        "https://m.itsnicethat.com/original_images/no_ideas-Design_Harder-0.png?class=w1080",
+        "https://m.itsnicethat.com/original_images/no_ideas-Design_Harder-3.png?class=w1080"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {}
+    },
+    {
+      "id": "pileo-20261207",
+      "title": "荷兰人力公司 Metaal Flex 更名 pileo：狮子符号配浅绿底",
+      "name": "pileo（原 Metaal Flex Nederland）",
+      "category": "标志设计",
+      "secondary": "品牌设计",
+      "region": "荷兰",
+      "studio": "Komma",
+      "date": "2026.12.07 报道",
+      "summary": "Brand New 12 月 7 日以 Spotted 收录荷兰公司 Metaal Flex Nederland BV 更名为 pileo 的新名称与识别，设计方 Komma。公开前后对比图：左侧是蓝色底、白色椭圆点阵围绕「Detachering METAAL FLEX NEDERLAND BV」的旧标；右侧浅绿底上是蓝色狮子侧影加小写 pileo 字标。公开标签含 blue、komma、ligature、lion、netherlands。正文与前后的完整应用未公开，发布日未注明，只记报道日 12.07。",
+      "source": "Brand New",
+      "url": "https://www.underconsideration.com/brandnew/archives/new_name_logo_and_identity_for_pileo_by_komma.php",
+      "note": "报道日 12.07；只据公开前后对比图与标签，未读订阅正文。",
+      "kind": "品牌焕新报道",
+      "images": [
+        "https://www.underconsideration.com/brandnew/wp/wp-content/uploads/2026/12/pileo_logo_before_after.png"
+      ],
+      "references": [],
+      "unavailable": false,
+      "collectionPlans": {}
+    }
+  ]
+}
